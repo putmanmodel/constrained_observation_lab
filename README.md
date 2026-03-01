@@ -75,3 +75,9 @@ See LICENSE.
 - Email: putmanmodel@pm.me
 - GitHub: @putmanmodel
 - For bugs/requests: open an Issue in this repo
+
+## Paper
+
+- Paper 1 (Zenodo): https://zenodo.org/records/18700957
+- Related papers / architecture repo: https://github.com/putmanmodel/spanda-architectural-framework
+- This repo includes backing artifacts under `artifacts/` (see `artifacts/README.md`).
