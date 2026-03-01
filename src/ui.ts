@@ -430,7 +430,8 @@ const DEFAULT_THREE_D_DEV_BASE = "http://localhost:5174/";
 
 function build3dDemoUrl(params: SimParams): string {
   const devBase = window.localStorage.getItem(THREE_D_DEV_BASE_KEY)?.trim() ?? "";
-  const url = devBase ? new URL(devBase) : new URL(THREE_D_BASE_PATH, window.location.href);
+  const isLocal = (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1");
+  const url = (devBase && isLocal) ? new URL(devBase) : new URL(THREE_D_BASE_PATH, window.location.href);
   url.searchParams.set("R", trimNumber(params.R));
   url.searchParams.set("z0", trimNumber(params.z0));
   url.searchParams.set("v", trimNumber(params.v));
