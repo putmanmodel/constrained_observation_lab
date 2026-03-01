@@ -783,7 +783,7 @@ export function wireUI(state: SimState): () => void {
   if (!window.localStorage.getItem(THREE_D_DEV_BASE_KEY)) {
     window.localStorage.setItem(THREE_D_DEV_BASE_KEY, DEFAULT_THREE_D_DEV_BASE);
   }
-  elements.dev3dBaseInput.value = window.localStorage.getItem(THREE_D_DEV_BASE_KEY) ?? DEFAULT_THREE_D_DEV_BASE;
+  elements.dev3dBaseInput.value = window.localStorage.getItem(THREE_D_DEV_BASE_KEY) ?? ((window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1") ? DEFAULT_THREE_D_DEV_BASE : "");
 
   elements.playPauseBtn.addEventListener("click", () => {
     state.running = !state.running;
