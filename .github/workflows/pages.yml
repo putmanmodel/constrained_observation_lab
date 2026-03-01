@@ -1,0 +1,63 @@
+name: Deploy GitHub Pages
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install (2D)
+        run: npm ci
+
+      - name: Build (2D)
+        run: npm run build -- --base=/constrained_observation_lab/
+
+      - name: Install (3D)
+        working-directory: constrained_observation_3d
+        run: npm ci
+
+      - name: Build (3D)
+        working-directory: constrained_observation_3d
+        run: npm run build -- --base=/constrained_observation_lab/constrained_observation_3d/
+
+      - name: Assemble site
+        run: |
+          rm -rf site
+          mkdir -p site
+          cp -R dist/* site/
+          mkdir -p site/constrained_observation_3d
+          cp -R constrained_observation_3d/dist/* site/constrained_observation_3d/
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    runs-on: ubuntu-latest
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

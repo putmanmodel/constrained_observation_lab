@@ -424,7 +424,7 @@ function downloadJsonFile(payload: unknown, filenameSuffix = "", timestamp = new
   URL.revokeObjectURL(url);
 }
 
-const THREE_D_BASE_PATH = "/constrained_observation_3d/";
+const THREE_D_BASE_PATH = "./constrained_observation_3d/";
 const THREE_D_DEV_BASE_KEY = "constrained_observation_3d_dev_base_url";
 const DEFAULT_THREE_D_DEV_BASE = "http://localhost:5174/";
 
