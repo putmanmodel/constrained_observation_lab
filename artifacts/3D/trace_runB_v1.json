@@ -1,0 +1,3780 @@
+{
+  "schemaVersion": "1.0",
+  "demoId": "constrained_observation_3d",
+  "units": {
+    "t": "seconds",
+    "r": "world_units",
+    "z": "world_units",
+    "distance": "world_units"
+  },
+  "meta": {
+    "title": "Constrained Observation 3D",
+    "timestampISO": "2026-03-01T03:13:21.612Z",
+    "metrics": {
+      "sampleCountAll": 468,
+      "sampleCountActive": 359,
+      "maxR": 2.4,
+      "maxRActive": 2.4,
+      "activeDurationSeconds": 5.967,
+      "minProbeDistance": 5.787918,
+      "maxProbeDistance": 9.204393,
+      "probeSampleCount": 468
+    }
+  },
+  "params": {
+    "R": 2.4,
+    "z0": 3,
+    "v": -0.8,
+    "timeScale": 1,
+    "view": "truth",
+    "activeRun": "B",
+    "showProbe": true,
+    "seed": "1"
+  },
+  "samples": [
+    {
+      "t": 0,
+      "z": 3,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.787918,
+      "probeVisible": true
+    },
+    {
+      "t": 0.017,
+      "z": 2.9864,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.790284,
+      "probeVisible": true
+    },
+    {
+      "t": 0.033,
+      "z": 2.9736,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.792538,
+      "probeVisible": true
+    },
+    {
+      "t": 0.05,
+      "z": 2.96,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.794963,
+      "probeVisible": true
+    },
+    {
+      "t": 0.066,
+      "z": 2.9472,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.797274,
+      "probeVisible": true
+    },
+    {
+      "t": 0.083,
+      "z": 2.9336,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.799759,
+      "probeVisible": true
+    },
+    {
+      "t": 0.1,
+      "z": 2.92,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.802275,
+      "probeVisible": true
+    },
+    {
+      "t": 0.117,
+      "z": 2.9064,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.804822,
+      "probeVisible": true
+    },
+    {
+      "t": 0.133,
+      "z": 2.8936,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.807247,
+      "probeVisible": true
+    },
+    {
+      "t": 0.15,
+      "z": 2.88,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.809854,
+      "probeVisible": true
+    },
+    {
+      "t": 0.167,
+      "z": 2.8664,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.812491,
+      "probeVisible": true
+    },
+    {
+      "t": 0.183,
+      "z": 2.8536,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.815001,
+      "probeVisible": true
+    },
+    {
+      "t": 0.199,
+      "z": 2.8408,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.817538,
+      "probeVisible": true
+    },
+    {
+      "t": 0.216,
+      "z": 2.8272,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.820263,
+      "probeVisible": true
+    },
+    {
+      "t": 0.233,
+      "z": 2.8136,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.823019,
+      "probeVisible": true
+    },
+    {
+      "t": 0.25,
+      "z": 2.8,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.825805,
+      "probeVisible": true
+    },
+    {
+      "t": 0.266,
+      "z": 2.7872,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.828455,
+      "probeVisible": true
+    },
+    {
+      "t": 0.283,
+      "z": 2.7736,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.8313,
+      "probeVisible": true
+    },
+    {
+      "t": 0.299,
+      "z": 2.7608,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.834005,
+      "probeVisible": true
+    },
+    {
+      "t": 0.317,
+      "z": 2.7464,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.837081,
+      "probeVisible": true
+    },
+    {
+      "t": 0.333,
+      "z": 2.7336,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.839843,
+      "probeVisible": true
+    },
+    {
+      "t": 0.35,
+      "z": 2.72,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.842808,
+      "probeVisible": true
+    },
+    {
+      "t": 0.366,
+      "z": 2.7072,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.845625,
+      "probeVisible": true
+    },
+    {
+      "t": 0.383,
+      "z": 2.6936,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.848648,
+      "probeVisible": true
+    },
+    {
+      "t": 0.399,
+      "z": 2.6808,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.85152,
+      "probeVisible": true
+    },
+    {
+      "t": 0.416,
+      "z": 2.6672,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.854601,
+      "probeVisible": true
+    },
+    {
+      "t": 0.433,
+      "z": 2.6536,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.857712,
+      "probeVisible": true
+    },
+    {
+      "t": 0.45,
+      "z": 2.64,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.860853,
+      "probeVisible": true
+    },
+    {
+      "t": 0.467,
+      "z": 2.6264,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.864024,
+      "probeVisible": true
+    },
+    {
+      "t": 0.483,
+      "z": 2.6136,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.867035,
+      "probeVisible": true
+    },
+    {
+      "t": 0.5,
+      "z": 2.6,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.870264,
+      "probeVisible": true
+    },
+    {
+      "t": 0.517,
+      "z": 2.5864,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.873522,
+      "probeVisible": true
+    },
+    {
+      "t": 0.533,
+      "z": 2.5736,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.876616,
+      "probeVisible": true
+    },
+    {
+      "t": 0.55,
+      "z": 2.56,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.879932,
+      "probeVisible": true
+    },
+    {
+      "t": 0.566,
+      "z": 2.5472,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.88308,
+      "probeVisible": true
+    },
+    {
+      "t": 0.583,
+      "z": 2.5336,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.886453,
+      "probeVisible": true
+    },
+    {
+      "t": 0.6,
+      "z": 2.52,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.889856,
+      "probeVisible": true
+    },
+    {
+      "t": 0.617,
+      "z": 2.5064,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.893288,
+      "probeVisible": true
+    },
+    {
+      "t": 0.633,
+      "z": 2.4936,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.896545,
+      "probeVisible": true
+    },
+    {
+      "t": 0.65,
+      "z": 2.48,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.900034,
+      "probeVisible": true
+    },
+    {
+      "t": 0.666,
+      "z": 2.4672,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.903344,
+      "probeVisible": true
+    },
+    {
+      "t": 0.683,
+      "z": 2.4536,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.90689,
+      "probeVisible": true
+    },
+    {
+      "t": 0.7,
+      "z": 2.44,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.910465,
+      "probeVisible": true
+    },
+    {
+      "t": 0.716,
+      "z": 2.4272,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.913857,
+      "probeVisible": true
+    },
+    {
+      "t": 0.733,
+      "z": 2.4136,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.917488,
+      "probeVisible": true
+    },
+    {
+      "t": 0.75,
+      "z": 2.4,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 5.921149,
+      "probeVisible": true
+    },
+    {
+      "t": 0.766,
+      "z": 2.3872,
+      "r": 0.24754,
+      "sliceVisible": true,
+      "probeDistance": 5.92462,
+      "probeVisible": true
+    },
+    {
+      "t": 0.783,
+      "z": 2.3736,
+      "r": 0.354997,
+      "sliceVisible": true,
+      "probeDistance": 5.928337,
+      "probeVisible": true
+    },
+    {
+      "t": 0.8,
+      "z": 2.36,
+      "r": 0.436348,
+      "sliceVisible": true,
+      "probeDistance": 5.932082,
+      "probeVisible": true
+    },
+    {
+      "t": 0.817,
+      "z": 2.3464,
+      "r": 0.504388,
+      "sliceVisible": true,
+      "probeDistance": 5.935857,
+      "probeVisible": true
+    },
+    {
+      "t": 0.833,
+      "z": 2.3336,
+      "r": 0.560634,
+      "sliceVisible": true,
+      "probeDistance": 5.939435,
+      "probeVisible": true
+    },
+    {
+      "t": 0.85,
+      "z": 2.32,
+      "r": 0.614492,
+      "sliceVisible": true,
+      "probeDistance": 5.943265,
+      "probeVisible": true
+    },
+    {
+      "t": 0.867,
+      "z": 2.3064,
+      "r": 0.663716,
+      "sliceVisible": true,
+      "probeDistance": 5.947124,
+      "probeVisible": true
+    },
+    {
+      "t": 0.883,
+      "z": 2.2936,
+      "r": 0.706682,
+      "sliceVisible": true,
+      "probeDistance": 5.950782,
+      "probeVisible": true
+    },
+    {
+      "t": 0.9,
+      "z": 2.28,
+      "r": 0.7494,
+      "sliceVisible": true,
+      "probeDistance": 5.954696,
+      "probeVisible": true
+    },
+    {
+      "t": 0.917,
+      "z": 2.2664,
+      "r": 0.789576,
+      "sliceVisible": true,
+      "probeDistance": 5.958638,
+      "probeVisible": true
+    },
+    {
+      "t": 0.933,
+      "z": 2.2536,
+      "r": 0.825401,
+      "sliceVisible": true,
+      "probeDistance": 5.962375,
+      "probeVisible": true
+    },
+    {
+      "t": 0.95,
+      "z": 2.24,
+      "r": 0.861626,
+      "sliceVisible": true,
+      "probeDistance": 5.966372,
+      "probeVisible": true
+    },
+    {
+      "t": 0.967,
+      "z": 2.2264,
+      "r": 0.896182,
+      "sliceVisible": true,
+      "probeDistance": 5.970398,
+      "probeVisible": true
+    },
+    {
+      "t": 0.983,
+      "z": 2.2136,
+      "r": 0.927348,
+      "sliceVisible": true,
+      "probeDistance": 5.974213,
+      "probeVisible": true
+    },
+    {
+      "t": 1,
+      "z": 2.2,
+      "r": 0.959166,
+      "sliceVisible": true,
+      "probeDistance": 5.978294,
+      "probeVisible": true
+    },
+    {
+      "t": 1.017,
+      "z": 2.1864,
+      "r": 0.989775,
+      "sliceVisible": true,
+      "probeDistance": 5.982403,
+      "probeVisible": true
+    },
+    {
+      "t": 1.033,
+      "z": 2.1736,
+      "r": 1.017577,
+      "sliceVisible": true,
+      "probeDistance": 5.986296,
+      "probeVisible": true
+    },
+    {
+      "t": 1.05,
+      "z": 2.16,
+      "r": 1.046136,
+      "sliceVisible": true,
+      "probeDistance": 5.990459,
+      "probeVisible": true
+    },
+    {
+      "t": 1.067,
+      "z": 2.1464,
+      "r": 1.073763,
+      "sliceVisible": true,
+      "probeDistance": 5.99465,
+      "probeVisible": true
+    },
+    {
+      "t": 1.083,
+      "z": 2.1336,
+      "r": 1.098977,
+      "sliceVisible": true,
+      "probeDistance": 5.998621,
+      "probeVisible": true
+    },
+    {
+      "t": 1.1,
+      "z": 2.12,
+      "r": 1.124989,
+      "sliceVisible": true,
+      "probeDistance": 6.002866,
+      "probeVisible": true
+    },
+    {
+      "t": 1.117,
+      "z": 2.1064,
+      "r": 1.150252,
+      "sliceVisible": true,
+      "probeDistance": 6.007139,
+      "probeVisible": true
+    },
+    {
+      "t": 1.133,
+      "z": 2.0936,
+      "r": 1.173388,
+      "sliceVisible": true,
+      "probeDistance": 6.011186,
+      "probeVisible": true
+    },
+    {
+      "t": 1.15,
+      "z": 2.08,
+      "r": 1.19733,
+      "sliceVisible": true,
+      "probeDistance": 6.015513,
+      "probeVisible": true
+    },
+    {
+      "t": 1.166,
+      "z": 2.0672,
+      "r": 1.219297,
+      "sliceVisible": true,
+      "probeDistance": 6.019611,
+      "probeVisible": true
+    },
+    {
+      "t": 1.183,
+      "z": 2.0536,
+      "r": 1.242066,
+      "sliceVisible": true,
+      "probeDistance": 6.023991,
+      "probeVisible": true
+    },
+    {
+      "t": 1.2,
+      "z": 2.04,
+      "r": 1.264278,
+      "sliceVisible": true,
+      "probeDistance": 6.028399,
+      "probeVisible": true
+    },
+    {
+      "t": 1.217,
+      "z": 2.0264,
+      "r": 1.285964,
+      "sliceVisible": true,
+      "probeDistance": 6.032835,
+      "probeVisible": true
+    },
+    {
+      "t": 1.233,
+      "z": 2.0136,
+      "r": 1.305915,
+      "sliceVisible": true,
+      "probeDistance": 6.037034,
+      "probeVisible": true
+    },
+    {
+      "t": 1.25,
+      "z": 2,
+      "r": 1.32665,
+      "sliceVisible": true,
+      "probeDistance": 6.041523,
+      "probeVisible": true
+    },
+    {
+      "t": 1.267,
+      "z": 1.9864,
+      "r": 1.346928,
+      "sliceVisible": true,
+      "probeDistance": 6.046039,
+      "probeVisible": true
+    },
+    {
+      "t": 1.283,
+      "z": 1.9736,
+      "r": 1.365615,
+      "sliceVisible": true,
+      "probeDistance": 6.050314,
+      "probeVisible": true
+    },
+    {
+      "t": 1.299,
+      "z": 1.9608,
+      "r": 1.38393,
+      "sliceVisible": true,
+      "probeDistance": 6.054613,
+      "probeVisible": true
+    },
+    {
+      "t": 1.316,
+      "z": 1.9472,
+      "r": 1.403001,
+      "sliceVisible": true,
+      "probeDistance": 6.059207,
+      "probeVisible": true
+    },
+    {
+      "t": 1.333,
+      "z": 1.9336,
+      "r": 1.421686,
+      "sliceVisible": true,
+      "probeDistance": 6.063828,
+      "probeVisible": true
+    },
+    {
+      "t": 1.349,
+      "z": 1.9208,
+      "r": 1.438933,
+      "sliceVisible": true,
+      "probeDistance": 6.068202,
+      "probeVisible": true
+    },
+    {
+      "t": 1.367,
+      "z": 1.9064,
+      "r": 1.457957,
+      "sliceVisible": true,
+      "probeDistance": 6.073151,
+      "probeVisible": true
+    },
+    {
+      "t": 1.383,
+      "z": 1.8936,
+      "r": 1.474544,
+      "sliceVisible": true,
+      "probeDistance": 6.077575,
+      "probeVisible": true
+    },
+    {
+      "t": 1.4,
+      "z": 1.88,
+      "r": 1.491844,
+      "sliceVisible": true,
+      "probeDistance": 6.082302,
+      "probeVisible": true
+    },
+    {
+      "t": 1.417,
+      "z": 1.8664,
+      "r": 1.508824,
+      "sliceVisible": true,
+      "probeDistance": 6.087056,
+      "probeVisible": true
+    },
+    {
+      "t": 1.433,
+      "z": 1.8536,
+      "r": 1.524522,
+      "sliceVisible": true,
+      "probeDistance": 6.091554,
+      "probeVisible": true
+    },
+    {
+      "t": 1.45,
+      "z": 1.84,
+      "r": 1.540909,
+      "sliceVisible": true,
+      "probeDistance": 6.09636,
+      "probeVisible": true
+    },
+    {
+      "t": 1.467,
+      "z": 1.8264,
+      "r": 1.557005,
+      "sliceVisible": true,
+      "probeDistance": 6.101191,
+      "probeVisible": true
+    },
+    {
+      "t": 1.483,
+      "z": 1.8136,
+      "r": 1.571895,
+      "sliceVisible": true,
+      "probeDistance": 6.105763,
+      "probeVisible": true
+    },
+    {
+      "t": 1.5,
+      "z": 1.8,
+      "r": 1.587451,
+      "sliceVisible": true,
+      "probeDistance": 6.110646,
+      "probeVisible": true
+    },
+    {
+      "t": 1.516,
+      "z": 1.7872,
+      "r": 1.601848,
+      "sliceVisible": true,
+      "probeDistance": 6.115266,
+      "probeVisible": true
+    },
+    {
+      "t": 1.532,
+      "z": 1.7744,
+      "r": 1.616015,
+      "sliceVisible": true,
+      "probeDistance": 6.11991,
+      "probeVisible": true
+    },
+    {
+      "t": 1.55,
+      "z": 1.76,
+      "r": 1.631686,
+      "sliceVisible": true,
+      "probeDistance": 6.125161,
+      "probeVisible": true
+    },
+    {
+      "t": 1.566,
+      "z": 1.7472,
+      "r": 1.645385,
+      "sliceVisible": true,
+      "probeDistance": 6.129854,
+      "probeVisible": true
+    },
+    {
+      "t": 1.582,
+      "z": 1.7344,
+      "r": 1.658872,
+      "sliceVisible": true,
+      "probeDistance": 6.13457,
+      "probeVisible": true
+    },
+    {
+      "t": 1.6,
+      "z": 1.72,
+      "r": 1.673798,
+      "sliceVisible": true,
+      "probeDistance": 6.139902,
+      "probeVisible": true
+    },
+    {
+      "t": 1.616,
+      "z": 1.7072,
+      "r": 1.686852,
+      "sliceVisible": true,
+      "probeDistance": 6.144667,
+      "probeVisible": true
+    },
+    {
+      "t": 1.633,
+      "z": 1.6936,
+      "r": 1.700506,
+      "sliceVisible": true,
+      "probeDistance": 6.149755,
+      "probeVisible": true
+    },
+    {
+      "t": 1.65,
+      "z": 1.68,
+      "r": 1.713943,
+      "sliceVisible": true,
+      "probeDistance": 6.154868,
+      "probeVisible": true
+    },
+    {
+      "t": 1.666,
+      "z": 1.6672,
+      "r": 1.726396,
+      "sliceVisible": true,
+      "probeDistance": 6.159704,
+      "probeVisible": true
+    },
+    {
+      "t": 1.683,
+      "z": 1.6536,
+      "r": 1.739427,
+      "sliceVisible": true,
+      "probeDistance": 6.164868,
+      "probeVisible": true
+    },
+    {
+      "t": 1.7,
+      "z": 1.64,
+      "r": 1.752256,
+      "sliceVisible": true,
+      "probeDistance": 6.170057,
+      "probeVisible": true
+    },
+    {
+      "t": 1.717,
+      "z": 1.6264,
+      "r": 1.764886,
+      "sliceVisible": true,
+      "probeDistance": 6.175271,
+      "probeVisible": true
+    },
+    {
+      "t": 1.733,
+      "z": 1.6136,
+      "r": 1.776596,
+      "sliceVisible": true,
+      "probeDistance": 6.180203,
+      "probeVisible": true
+    },
+    {
+      "t": 1.75,
+      "z": 1.6,
+      "r": 1.788854,
+      "sliceVisible": true,
+      "probeDistance": 6.185467,
+      "probeVisible": true
+    },
+    {
+      "t": 1.767,
+      "z": 1.5864,
+      "r": 1.800926,
+      "sliceVisible": true,
+      "probeDistance": 6.190756,
+      "probeVisible": true
+    },
+    {
+      "t": 1.783,
+      "z": 1.5736,
+      "r": 1.812121,
+      "sliceVisible": true,
+      "probeDistance": 6.195758,
+      "probeVisible": true
+    },
+    {
+      "t": 1.8,
+      "z": 1.56,
+      "r": 1.823842,
+      "sliceVisible": true,
+      "probeDistance": 6.201097,
+      "probeVisible": true
+    },
+    {
+      "t": 1.816,
+      "z": 1.5472,
+      "r": 1.834713,
+      "sliceVisible": true,
+      "probeDistance": 6.206144,
+      "probeVisible": true
+    },
+    {
+      "t": 1.832,
+      "z": 1.5344,
+      "r": 1.845431,
+      "sliceVisible": true,
+      "probeDistance": 6.211214,
+      "probeVisible": true
+    },
+    {
+      "t": 1.85,
+      "z": 1.52,
+      "r": 1.85731,
+      "sliceVisible": true,
+      "probeDistance": 6.216945,
+      "probeVisible": true
+    },
+    {
+      "t": 1.866,
+      "z": 1.5072,
+      "r": 1.867712,
+      "sliceVisible": true,
+      "probeDistance": 6.222062,
+      "probeVisible": true
+    },
+    {
+      "t": 1.882,
+      "z": 1.4944,
+      "r": 1.877969,
+      "sliceVisible": true,
+      "probeDistance": 6.227201,
+      "probeVisible": true
+    },
+    {
+      "t": 1.9,
+      "z": 1.48,
+      "r": 1.889339,
+      "sliceVisible": true,
+      "probeDistance": 6.233009,
+      "probeVisible": true
+    },
+    {
+      "t": 1.917,
+      "z": 1.4664,
+      "r": 1.899913,
+      "sliceVisible": true,
+      "probeDistance": 6.23852,
+      "probeVisible": true
+    },
+    {
+      "t": 1.933,
+      "z": 1.4536,
+      "r": 1.909724,
+      "sliceVisible": true,
+      "probeDistance": 6.243729,
+      "probeVisible": true
+    },
+    {
+      "t": 1.95,
+      "z": 1.44,
+      "r": 1.92,
+      "sliceVisible": true,
+      "probeDistance": 6.249288,
+      "probeVisible": true
+    },
+    {
+      "t": 1.967,
+      "z": 1.4264,
+      "r": 1.930125,
+      "sliceVisible": true,
+      "probeDistance": 6.254871,
+      "probeVisible": true
+    },
+    {
+      "t": 1.983,
+      "z": 1.4136,
+      "r": 1.939519,
+      "sliceVisible": true,
+      "probeDistance": 6.260149,
+      "probeVisible": true
+    },
+    {
+      "t": 2,
+      "z": 1.4,
+      "r": 1.949359,
+      "sliceVisible": true,
+      "probeDistance": 6.26578,
+      "probeVisible": true
+    },
+    {
+      "t": 2.016,
+      "z": 1.3872,
+      "r": 1.958488,
+      "sliceVisible": true,
+      "probeDistance": 6.271102,
+      "probeVisible": true
+    },
+    {
+      "t": 2.033,
+      "z": 1.3736,
+      "r": 1.968051,
+      "sliceVisible": true,
+      "probeDistance": 6.276781,
+      "probeVisible": true
+    },
+    {
+      "t": 2.05,
+      "z": 1.36,
+      "r": 1.977473,
+      "sliceVisible": true,
+      "probeDistance": 6.282484,
+      "probeVisible": true
+    },
+    {
+      "t": 2.067,
+      "z": 1.3464,
+      "r": 1.986758,
+      "sliceVisible": true,
+      "probeDistance": 6.288211,
+      "probeVisible": true
+    },
+    {
+      "t": 2.083,
+      "z": 1.3336,
+      "r": 1.995372,
+      "sliceVisible": true,
+      "probeDistance": 6.293623,
+      "probeVisible": true
+    },
+    {
+      "t": 2.1,
+      "z": 1.32,
+      "r": 2.004395,
+      "sliceVisible": true,
+      "probeDistance": 6.299397,
+      "probeVisible": true
+    },
+    {
+      "t": 2.116,
+      "z": 1.3072,
+      "r": 2.012766,
+      "sliceVisible": true,
+      "probeDistance": 6.304853,
+      "probeVisible": true
+    },
+    {
+      "t": 2.133,
+      "z": 1.2936,
+      "r": 2.021534,
+      "sliceVisible": true,
+      "probeDistance": 6.310674,
+      "probeVisible": true
+    },
+    {
+      "t": 2.149,
+      "z": 1.2808,
+      "r": 2.029668,
+      "sliceVisible": true,
+      "probeDistance": 6.316174,
+      "probeVisible": true
+    },
+    {
+      "t": 2.167,
+      "z": 1.2664,
+      "r": 2.038684,
+      "sliceVisible": true,
+      "probeDistance": 6.322386,
+      "probeVisible": true
+    },
+    {
+      "t": 2.183,
+      "z": 1.2536,
+      "r": 2.046579,
+      "sliceVisible": true,
+      "probeDistance": 6.327931,
+      "probeVisible": true
+    },
+    {
+      "t": 2.199,
+      "z": 1.2408,
+      "r": 2.054365,
+      "sliceVisible": true,
+      "probeDistance": 6.333497,
+      "probeVisible": true
+    },
+    {
+      "t": 2.217,
+      "z": 1.2264,
+      "r": 2.062994,
+      "sliceVisible": true,
+      "probeDistance": 6.339784,
+      "probeVisible": true
+    },
+    {
+      "t": 2.233,
+      "z": 1.2136,
+      "r": 2.070549,
+      "sliceVisible": true,
+      "probeDistance": 6.345394,
+      "probeVisible": true
+    },
+    {
+      "t": 2.25,
+      "z": 1.2,
+      "r": 2.078461,
+      "sliceVisible": true,
+      "probeDistance": 6.351378,
+      "probeVisible": true
+    },
+    {
+      "t": 2.266,
+      "z": 1.1872,
+      "r": 2.085799,
+      "sliceVisible": true,
+      "probeDistance": 6.357031,
+      "probeVisible": true
+    },
+    {
+      "t": 2.283,
+      "z": 1.1736,
+      "r": 2.093481,
+      "sliceVisible": true,
+      "probeDistance": 6.36306,
+      "probeVisible": true
+    },
+    {
+      "t": 2.3,
+      "z": 1.16,
+      "r": 2.101047,
+      "sliceVisible": true,
+      "probeDistance": 6.369113,
+      "probeVisible": true
+    },
+    {
+      "t": 2.317,
+      "z": 1.1464,
+      "r": 2.108499,
+      "sliceVisible": true,
+      "probeDistance": 6.375189,
+      "probeVisible": true
+    },
+    {
+      "t": 2.333,
+      "z": 1.1336,
+      "r": 2.115408,
+      "sliceVisible": true,
+      "probeDistance": 6.380929,
+      "probeVisible": true
+    },
+    {
+      "t": 2.35,
+      "z": 1.12,
+      "r": 2.12264,
+      "sliceVisible": true,
+      "probeDistance": 6.387049,
+      "probeVisible": true
+    },
+    {
+      "t": 2.367,
+      "z": 1.1064,
+      "r": 2.12976,
+      "sliceVisible": true,
+      "probeDistance": 6.393193,
+      "probeVisible": true
+    },
+    {
+      "t": 2.383,
+      "z": 1.0936,
+      "r": 2.136361,
+      "sliceVisible": true,
+      "probeDistance": 6.398997,
+      "probeVisible": true
+    },
+    {
+      "t": 2.4,
+      "z": 1.08,
+      "r": 2.143269,
+      "sliceVisible": true,
+      "probeDistance": 6.405185,
+      "probeVisible": true
+    },
+    {
+      "t": 2.417,
+      "z": 1.0664,
+      "r": 2.150068,
+      "sliceVisible": true,
+      "probeDistance": 6.411397,
+      "probeVisible": true
+    },
+    {
+      "t": 2.433,
+      "z": 1.0536,
+      "r": 2.156369,
+      "sliceVisible": true,
+      "probeDistance": 6.417264,
+      "probeVisible": true
+    },
+    {
+      "t": 2.449,
+      "z": 1.0408,
+      "r": 2.162576,
+      "sliceVisible": true,
+      "probeDistance": 6.423151,
+      "probeVisible": true
+    },
+    {
+      "t": 2.467,
+      "z": 1.0264,
+      "r": 2.169448,
+      "sliceVisible": true,
+      "probeDistance": 6.429798,
+      "probeVisible": true
+    },
+    {
+      "t": 2.483,
+      "z": 1.0136,
+      "r": 2.175457,
+      "sliceVisible": true,
+      "probeDistance": 6.435727,
+      "probeVisible": true
+    },
+    {
+      "t": 2.5,
+      "z": 1,
+      "r": 2.181742,
+      "sliceVisible": true,
+      "probeDistance": 6.442049,
+      "probeVisible": true
+    },
+    {
+      "t": 2.517,
+      "z": 0.9864,
+      "r": 2.187925,
+      "sliceVisible": true,
+      "probeDistance": 6.448394,
+      "probeVisible": true
+    },
+    {
+      "t": 2.533,
+      "z": 0.9736,
+      "r": 2.193651,
+      "sliceVisible": true,
+      "probeDistance": 6.454386,
+      "probeVisible": true
+    },
+    {
+      "t": 2.55,
+      "z": 0.96,
+      "r": 2.199636,
+      "sliceVisible": true,
+      "probeDistance": 6.460774,
+      "probeVisible": true
+    },
+    {
+      "t": 2.567,
+      "z": 0.9464,
+      "r": 2.205522,
+      "sliceVisible": true,
+      "probeDistance": 6.467184,
+      "probeVisible": true
+    },
+    {
+      "t": 2.583,
+      "z": 0.9336,
+      "r": 2.210971,
+      "sliceVisible": true,
+      "probeDistance": 6.473238,
+      "probeVisible": true
+    },
+    {
+      "t": 2.6,
+      "z": 0.92,
+      "r": 2.216664,
+      "sliceVisible": true,
+      "probeDistance": 6.479691,
+      "probeVisible": true
+    },
+    {
+      "t": 2.617,
+      "z": 0.9064,
+      "r": 2.22226,
+      "sliceVisible": true,
+      "probeDistance": 6.486167,
+      "probeVisible": true
+    },
+    {
+      "t": 2.633,
+      "z": 0.8936,
+      "r": 2.227438,
+      "sliceVisible": true,
+      "probeDistance": 6.492282,
+      "probeVisible": true
+    },
+    {
+      "t": 2.65,
+      "z": 0.88,
+      "r": 2.232846,
+      "sliceVisible": true,
+      "probeDistance": 6.4988,
+      "probeVisible": true
+    },
+    {
+      "t": 2.666,
+      "z": 0.8672,
+      "r": 2.237848,
+      "sliceVisible": true,
+      "probeDistance": 6.504955,
+      "probeVisible": true
+    },
+    {
+      "t": 2.683,
+      "z": 0.8536,
+      "r": 2.243071,
+      "sliceVisible": true,
+      "probeDistance": 6.511515,
+      "probeVisible": true
+    },
+    {
+      "t": 2.7,
+      "z": 0.84,
+      "r": 2.248199,
+      "sliceVisible": true,
+      "probeDistance": 6.518098,
+      "probeVisible": true
+    },
+    {
+      "t": 2.717,
+      "z": 0.8264,
+      "r": 2.253234,
+      "sliceVisible": true,
+      "probeDistance": 6.524702,
+      "probeVisible": true
+    },
+    {
+      "t": 2.733,
+      "z": 0.8136,
+      "r": 2.257887,
+      "sliceVisible": true,
+      "probeDistance": 6.530938,
+      "probeVisible": true
+    },
+    {
+      "t": 2.75,
+      "z": 0.8,
+      "r": 2.262742,
+      "sliceVisible": true,
+      "probeDistance": 6.537584,
+      "probeVisible": true
+    },
+    {
+      "t": 2.767,
+      "z": 0.7864,
+      "r": 2.267504,
+      "sliceVisible": true,
+      "probeDistance": 6.544251,
+      "probeVisible": true
+    },
+    {
+      "t": 2.783,
+      "z": 0.7736,
+      "r": 2.271903,
+      "sliceVisible": true,
+      "probeDistance": 6.550546,
+      "probeVisible": true
+    },
+    {
+      "t": 2.8,
+      "z": 0.76,
+      "r": 2.276489,
+      "sliceVisible": true,
+      "probeDistance": 6.557256,
+      "probeVisible": true
+    },
+    {
+      "t": 2.817,
+      "z": 0.7464,
+      "r": 2.280984,
+      "sliceVisible": true,
+      "probeDistance": 6.563986,
+      "probeVisible": true
+    },
+    {
+      "t": 2.833,
+      "z": 0.7336,
+      "r": 2.285133,
+      "sliceVisible": true,
+      "probeDistance": 6.57034,
+      "probeVisible": true
+    },
+    {
+      "t": 2.85,
+      "z": 0.72,
+      "r": 2.289454,
+      "sliceVisible": true,
+      "probeDistance": 6.577112,
+      "probeVisible": true
+    },
+    {
+      "t": 2.867,
+      "z": 0.7064,
+      "r": 2.293687,
+      "sliceVisible": true,
+      "probeDistance": 6.583905,
+      "probeVisible": true
+    },
+    {
+      "t": 2.883,
+      "z": 0.6936,
+      "r": 2.29759,
+      "sliceVisible": true,
+      "probeDistance": 6.590317,
+      "probeVisible": true
+    },
+    {
+      "t": 2.9,
+      "z": 0.68,
+      "r": 2.301652,
+      "sliceVisible": true,
+      "probeDistance": 6.597151,
+      "probeVisible": true
+    },
+    {
+      "t": 2.916,
+      "z": 0.6672,
+      "r": 2.305395,
+      "sliceVisible": true,
+      "probeDistance": 6.603602,
+      "probeVisible": true
+    },
+    {
+      "t": 2.933,
+      "z": 0.6536,
+      "r": 2.309287,
+      "sliceVisible": true,
+      "probeDistance": 6.610476,
+      "probeVisible": true
+    },
+    {
+      "t": 2.95,
+      "z": 0.64,
+      "r": 2.313093,
+      "sliceVisible": true,
+      "probeDistance": 6.617371,
+      "probeVisible": true
+    },
+    {
+      "t": 2.966,
+      "z": 0.6272,
+      "r": 2.316597,
+      "sliceVisible": true,
+      "probeDistance": 6.62388,
+      "probeVisible": true
+    },
+    {
+      "t": 2.983,
+      "z": 0.6136,
+      "r": 2.320236,
+      "sliceVisible": true,
+      "probeDistance": 6.630815,
+      "probeVisible": true
+    },
+    {
+      "t": 3,
+      "z": 0.6,
+      "r": 2.32379,
+      "sliceVisible": true,
+      "probeDistance": 6.637771,
+      "probeVisible": true
+    },
+    {
+      "t": 3.016,
+      "z": 0.5872,
+      "r": 2.327057,
+      "sliceVisible": true,
+      "probeDistance": 6.644336,
+      "probeVisible": true
+    },
+    {
+      "t": 3.033,
+      "z": 0.5736,
+      "r": 2.330447,
+      "sliceVisible": true,
+      "probeDistance": 6.651332,
+      "probeVisible": true
+    },
+    {
+      "t": 3.05,
+      "z": 0.56,
+      "r": 2.333752,
+      "sliceVisible": true,
+      "probeDistance": 6.658348,
+      "probeVisible": true
+    },
+    {
+      "t": 3.066,
+      "z": 0.5472,
+      "r": 2.336787,
+      "sliceVisible": true,
+      "probeDistance": 6.66497,
+      "probeVisible": true
+    },
+    {
+      "t": 3.083,
+      "z": 0.5336,
+      "r": 2.33993,
+      "sliceVisible": true,
+      "probeDistance": 6.672026,
+      "probeVisible": true
+    },
+    {
+      "t": 3.099,
+      "z": 0.5208,
+      "r": 2.342812,
+      "sliceVisible": true,
+      "probeDistance": 6.678685,
+      "probeVisible": true
+    },
+    {
+      "t": 3.117,
+      "z": 0.5064,
+      "r": 2.345967,
+      "sliceVisible": true,
+      "probeDistance": 6.686198,
+      "probeVisible": true
+    },
+    {
+      "t": 3.133,
+      "z": 0.4936,
+      "r": 2.348693,
+      "sliceVisible": true,
+      "probeDistance": 6.692895,
+      "probeVisible": true
+    },
+    {
+      "t": 3.15,
+      "z": 0.48,
+      "r": 2.35151,
+      "sliceVisible": true,
+      "probeDistance": 6.70003,
+      "probeVisible": true
+    },
+    {
+      "t": 3.166,
+      "z": 0.4672,
+      "r": 2.354087,
+      "sliceVisible": true,
+      "probeDistance": 6.706763,
+      "probeVisible": true
+    },
+    {
+      "t": 3.183,
+      "z": 0.4536,
+      "r": 2.356745,
+      "sliceVisible": true,
+      "probeDistance": 6.713937,
+      "probeVisible": true
+    },
+    {
+      "t": 3.2,
+      "z": 0.44,
+      "r": 2.359322,
+      "sliceVisible": true,
+      "probeDistance": 6.721131,
+      "probeVisible": true
+    },
+    {
+      "t": 3.216,
+      "z": 0.4272,
+      "r": 2.361673,
+      "sliceVisible": true,
+      "probeDistance": 6.727919,
+      "probeVisible": true
+    },
+    {
+      "t": 3.233,
+      "z": 0.4136,
+      "r": 2.364093,
+      "sliceVisible": true,
+      "probeDistance": 6.735151,
+      "probeVisible": true
+    },
+    {
+      "t": 3.25,
+      "z": 0.4,
+      "r": 2.366432,
+      "sliceVisible": true,
+      "probeDistance": 6.742403,
+      "probeVisible": true
+    },
+    {
+      "t": 3.266,
+      "z": 0.3872,
+      "r": 2.36856,
+      "sliceVisible": true,
+      "probeDistance": 6.749246,
+      "probeVisible": true
+    },
+    {
+      "t": 3.282,
+      "z": 0.3744,
+      "r": 2.370617,
+      "sliceVisible": true,
+      "probeDistance": 6.756107,
+      "probeVisible": true
+    },
+    {
+      "t": 3.3,
+      "z": 0.36,
+      "r": 2.372846,
+      "sliceVisible": true,
+      "probeDistance": 6.763845,
+      "probeVisible": true
+    },
+    {
+      "t": 3.316,
+      "z": 0.3472,
+      "r": 2.374753,
+      "sliceVisible": true,
+      "probeDistance": 6.770742,
+      "probeVisible": true
+    },
+    {
+      "t": 3.332,
+      "z": 0.3344,
+      "r": 2.376589,
+      "sliceVisible": true,
+      "probeDistance": 6.777656,
+      "probeVisible": true
+    },
+    {
+      "t": 3.35,
+      "z": 0.32,
+      "r": 2.378571,
+      "sliceVisible": true,
+      "probeDistance": 6.785455,
+      "probeVisible": true
+    },
+    {
+      "t": 3.366,
+      "z": 0.3072,
+      "r": 2.380258,
+      "sliceVisible": true,
+      "probeDistance": 6.792405,
+      "probeVisible": true
+    },
+    {
+      "t": 3.383,
+      "z": 0.2936,
+      "r": 2.381974,
+      "sliceVisible": true,
+      "probeDistance": 6.799809,
+      "probeVisible": true
+    },
+    {
+      "t": 3.4,
+      "z": 0.28,
+      "r": 2.383611,
+      "sliceVisible": true,
+      "probeDistance": 6.807231,
+      "probeVisible": true
+    },
+    {
+      "t": 3.416,
+      "z": 0.2672,
+      "r": 2.385079,
+      "sliceVisible": true,
+      "probeDistance": 6.814235,
+      "probeVisible": true
+    },
+    {
+      "t": 3.432,
+      "z": 0.2544,
+      "r": 2.386479,
+      "sliceVisible": true,
+      "probeDistance": 6.821255,
+      "probeVisible": true
+    },
+    {
+      "t": 3.45,
+      "z": 0.24,
+      "r": 2.38797,
+      "sliceVisible": true,
+      "probeDistance": 6.829173,
+      "probeVisible": true
+    },
+    {
+      "t": 3.466,
+      "z": 0.2272,
+      "r": 2.389222,
+      "sliceVisible": true,
+      "probeDistance": 6.836228,
+      "probeVisible": true
+    },
+    {
+      "t": 3.483,
+      "z": 0.2136,
+      "r": 2.390476,
+      "sliceVisible": true,
+      "probeDistance": 6.843743,
+      "probeVisible": true
+    },
+    {
+      "t": 3.5,
+      "z": 0.2,
+      "r": 2.391652,
+      "sliceVisible": true,
+      "probeDistance": 6.851277,
+      "probeVisible": true
+    },
+    {
+      "t": 3.516,
+      "z": 0.1872,
+      "r": 2.392688,
+      "sliceVisible": true,
+      "probeDistance": 6.858385,
+      "probeVisible": true
+    },
+    {
+      "t": 3.533,
+      "z": 0.1736,
+      "r": 2.393713,
+      "sliceVisible": true,
+      "probeDistance": 6.865955,
+      "probeVisible": true
+    },
+    {
+      "t": 3.55,
+      "z": 0.16,
+      "r": 2.394661,
+      "sliceVisible": true,
+      "probeDistance": 6.873543,
+      "probeVisible": true
+    },
+    {
+      "t": 3.567,
+      "z": 0.1464,
+      "r": 2.395531,
+      "sliceVisible": true,
+      "probeDistance": 6.881151,
+      "probeVisible": true
+    },
+    {
+      "t": 3.583,
+      "z": 0.1336,
+      "r": 2.396279,
+      "sliceVisible": true,
+      "probeDistance": 6.888327,
+      "probeVisible": true
+    },
+    {
+      "t": 3.6,
+      "z": 0.12,
+      "r": 2.396998,
+      "sliceVisible": true,
+      "probeDistance": 6.89597,
+      "probeVisible": true
+    },
+    {
+      "t": 3.617,
+      "z": 0.1064,
+      "r": 2.39764,
+      "sliceVisible": true,
+      "probeDistance": 6.903631,
+      "probeVisible": true
+    },
+    {
+      "t": 3.633,
+      "z": 0.0936,
+      "r": 2.398174,
+      "sliceVisible": true,
+      "probeDistance": 6.910858,
+      "probeVisible": true
+    },
+    {
+      "t": 3.65,
+      "z": 0.08,
+      "r": 2.398666,
+      "sliceVisible": true,
+      "probeDistance": 6.918555,
+      "probeVisible": true
+    },
+    {
+      "t": 3.667,
+      "z": 0.0664,
+      "r": 2.399081,
+      "sliceVisible": true,
+      "probeDistance": 6.926269,
+      "probeVisible": true
+    },
+    {
+      "t": 3.683,
+      "z": 0.0536,
+      "r": 2.399401,
+      "sliceVisible": true,
+      "probeDistance": 6.933547,
+      "probeVisible": true
+    },
+    {
+      "t": 3.7,
+      "z": 0.04,
+      "r": 2.399667,
+      "sliceVisible": true,
+      "probeDistance": 6.941297,
+      "probeVisible": true
+    },
+    {
+      "t": 3.717,
+      "z": 0.0264,
+      "r": 2.399855,
+      "sliceVisible": true,
+      "probeDistance": 6.949064,
+      "probeVisible": true
+    },
+    {
+      "t": 3.733,
+      "z": 0.0136,
+      "r": 2.399961,
+      "sliceVisible": true,
+      "probeDistance": 6.956392,
+      "probeVisible": true
+    },
+    {
+      "t": 3.75,
+      "z": 0,
+      "r": 2.4,
+      "sliceVisible": true,
+      "probeDistance": 6.964194,
+      "probeVisible": true
+    },
+    {
+      "t": 3.767,
+      "z": -0.0136,
+      "r": 2.399961,
+      "sliceVisible": true,
+      "probeDistance": 6.972014,
+      "probeVisible": true
+    },
+    {
+      "t": 3.783,
+      "z": -0.0264,
+      "r": 2.399855,
+      "sliceVisible": true,
+      "probeDistance": 6.979391,
+      "probeVisible": true
+    },
+    {
+      "t": 3.8,
+      "z": -0.04,
+      "r": 2.399667,
+      "sliceVisible": true,
+      "probeDistance": 6.987246,
+      "probeVisible": true
+    },
+    {
+      "t": 3.817,
+      "z": -0.0536,
+      "r": 2.399401,
+      "sliceVisible": true,
+      "probeDistance": 6.995118,
+      "probeVisible": true
+    },
+    {
+      "t": 3.833,
+      "z": -0.0664,
+      "r": 2.399081,
+      "sliceVisible": true,
+      "probeDistance": 7.002543,
+      "probeVisible": true
+    },
+    {
+      "t": 3.85,
+      "z": -0.08,
+      "r": 2.398666,
+      "sliceVisible": true,
+      "probeDistance": 7.010449,
+      "probeVisible": true
+    },
+    {
+      "t": 3.867,
+      "z": -0.0936,
+      "r": 2.398174,
+      "sliceVisible": true,
+      "probeDistance": 7.018373,
+      "probeVisible": true
+    },
+    {
+      "t": 3.883,
+      "z": -0.1064,
+      "r": 2.39764,
+      "sliceVisible": true,
+      "probeDistance": 7.025847,
+      "probeVisible": true
+    },
+    {
+      "t": 3.9,
+      "z": -0.12,
+      "r": 2.396998,
+      "sliceVisible": true,
+      "probeDistance": 7.033804,
+      "probeVisible": true
+    },
+    {
+      "t": 3.917,
+      "z": -0.1336,
+      "r": 2.396279,
+      "sliceVisible": true,
+      "probeDistance": 7.041779,
+      "probeVisible": true
+    },
+    {
+      "t": 3.933,
+      "z": -0.1464,
+      "r": 2.395531,
+      "sliceVisible": true,
+      "probeDistance": 7.0493,
+      "probeVisible": true
+    },
+    {
+      "t": 3.95,
+      "z": -0.16,
+      "r": 2.394661,
+      "sliceVisible": true,
+      "probeDistance": 7.057308,
+      "probeVisible": true
+    },
+    {
+      "t": 3.967,
+      "z": -0.1736,
+      "r": 2.393713,
+      "sliceVisible": true,
+      "probeDistance": 7.065333,
+      "probeVisible": true
+    },
+    {
+      "t": 3.983,
+      "z": -0.1864,
+      "r": 2.392751,
+      "sliceVisible": true,
+      "probeDistance": 7.072902,
+      "probeVisible": true
+    },
+    {
+      "t": 4,
+      "z": -0.2,
+      "r": 2.391652,
+      "sliceVisible": true,
+      "probeDistance": 7.08096,
+      "probeVisible": true
+    },
+    {
+      "t": 4.017,
+      "z": -0.2136,
+      "r": 2.390476,
+      "sliceVisible": true,
+      "probeDistance": 7.089036,
+      "probeVisible": true
+    },
+    {
+      "t": 4.033,
+      "z": -0.2264,
+      "r": 2.389298,
+      "sliceVisible": true,
+      "probeDistance": 7.096651,
+      "probeVisible": true
+    },
+    {
+      "t": 4.05,
+      "z": -0.24,
+      "r": 2.38797,
+      "sliceVisible": true,
+      "probeDistance": 7.104759,
+      "probeVisible": true
+    },
+    {
+      "t": 4.066,
+      "z": -0.2528,
+      "r": 2.386649,
+      "sliceVisible": true,
+      "probeDistance": 7.112405,
+      "probeVisible": true
+    },
+    {
+      "t": 4.083,
+      "z": -0.2664,
+      "r": 2.385169,
+      "sliceVisible": true,
+      "probeDistance": 7.120546,
+      "probeVisible": true
+    },
+    {
+      "t": 4.1,
+      "z": -0.28,
+      "r": 2.383611,
+      "sliceVisible": true,
+      "probeDistance": 7.128703,
+      "probeVisible": true
+    },
+    {
+      "t": 4.117,
+      "z": -0.2936,
+      "r": 2.381974,
+      "sliceVisible": true,
+      "probeDistance": 7.136876,
+      "probeVisible": true
+    },
+    {
+      "t": 4.133,
+      "z": -0.3064,
+      "r": 2.380361,
+      "sliceVisible": true,
+      "probeDistance": 7.144584,
+      "probeVisible": true
+    },
+    {
+      "t": 4.15,
+      "z": -0.32,
+      "r": 2.378571,
+      "sliceVisible": true,
+      "probeDistance": 7.15279,
+      "probeVisible": true
+    },
+    {
+      "t": 4.167,
+      "z": -0.3336,
+      "r": 2.376702,
+      "sliceVisible": true,
+      "probeDistance": 7.161012,
+      "probeVisible": true
+    },
+    {
+      "t": 4.183,
+      "z": -0.3464,
+      "r": 2.37487,
+      "sliceVisible": true,
+      "probeDistance": 7.168765,
+      "probeVisible": true
+    },
+    {
+      "t": 4.199,
+      "z": -0.3592,
+      "r": 2.372968,
+      "sliceVisible": true,
+      "probeDistance": 7.176533,
+      "probeVisible": true
+    },
+    {
+      "t": 4.216,
+      "z": -0.3728,
+      "r": 2.370869,
+      "sliceVisible": true,
+      "probeDistance": 7.184802,
+      "probeVisible": true
+    },
+    {
+      "t": 4.233,
+      "z": -0.3864,
+      "r": 2.368691,
+      "sliceVisible": true,
+      "probeDistance": 7.193087,
+      "probeVisible": true
+    },
+    {
+      "t": 4.25,
+      "z": -0.4,
+      "r": 2.366432,
+      "sliceVisible": true,
+      "probeDistance": 7.201389,
+      "probeVisible": true
+    },
+    {
+      "t": 4.267,
+      "z": -0.4136,
+      "r": 2.364093,
+      "sliceVisible": true,
+      "probeDistance": 7.209706,
+      "probeVisible": true
+    },
+    {
+      "t": 4.283,
+      "z": -0.4264,
+      "r": 2.361818,
+      "sliceVisible": true,
+      "probeDistance": 7.217549,
+      "probeVisible": true
+    },
+    {
+      "t": 4.3,
+      "z": -0.44,
+      "r": 2.359322,
+      "sliceVisible": true,
+      "probeDistance": 7.225898,
+      "probeVisible": true
+    },
+    {
+      "t": 4.316,
+      "z": -0.4528,
+      "r": 2.356899,
+      "sliceVisible": true,
+      "probeDistance": 7.23377,
+      "probeVisible": true
+    },
+    {
+      "t": 4.333,
+      "z": -0.4664,
+      "r": 2.354245,
+      "sliceVisible": true,
+      "probeDistance": 7.242149,
+      "probeVisible": true
+    },
+    {
+      "t": 4.349,
+      "z": -0.4792,
+      "r": 2.351673,
+      "sliceVisible": true,
+      "probeDistance": 7.250051,
+      "probeVisible": true
+    },
+    {
+      "t": 4.367,
+      "z": -0.4936,
+      "r": 2.348693,
+      "sliceVisible": true,
+      "probeDistance": 7.258956,
+      "probeVisible": true
+    },
+    {
+      "t": 4.383,
+      "z": -0.5064,
+      "r": 2.345967,
+      "sliceVisible": true,
+      "probeDistance": 7.266887,
+      "probeVisible": true
+    },
+    {
+      "t": 4.4,
+      "z": -0.52,
+      "r": 2.34299,
+      "sliceVisible": true,
+      "probeDistance": 7.275328,
+      "probeVisible": true
+    },
+    {
+      "t": 4.417,
+      "z": -0.5336,
+      "r": 2.33993,
+      "sliceVisible": true,
+      "probeDistance": 7.283785,
+      "probeVisible": true
+    },
+    {
+      "t": 4.433,
+      "z": -0.5464,
+      "r": 2.336974,
+      "sliceVisible": true,
+      "probeDistance": 7.291759,
+      "probeVisible": true
+    },
+    {
+      "t": 4.449,
+      "z": -0.5592,
+      "r": 2.333944,
+      "sliceVisible": true,
+      "probeDistance": 7.299747,
+      "probeVisible": true
+    },
+    {
+      "t": 4.467,
+      "z": -0.5736,
+      "r": 2.330447,
+      "sliceVisible": true,
+      "probeDistance": 7.308749,
+      "probeVisible": true
+    },
+    {
+      "t": 4.483,
+      "z": -0.5864,
+      "r": 2.327259,
+      "sliceVisible": true,
+      "probeDistance": 7.316766,
+      "probeVisible": true
+    },
+    {
+      "t": 4.5,
+      "z": -0.6,
+      "r": 2.32379,
+      "sliceVisible": true,
+      "probeDistance": 7.325299,
+      "probeVisible": true
+    },
+    {
+      "t": 4.516,
+      "z": -0.6128,
+      "r": 2.320447,
+      "sliceVisible": true,
+      "probeDistance": 7.333343,
+      "probeVisible": true
+    },
+    {
+      "t": 4.533,
+      "z": -0.6264,
+      "r": 2.316813,
+      "sliceVisible": true,
+      "probeDistance": 7.341906,
+      "probeVisible": true
+    },
+    {
+      "t": 4.55,
+      "z": -0.64,
+      "r": 2.313093,
+      "sliceVisible": true,
+      "probeDistance": 7.350483,
+      "probeVisible": true
+    },
+    {
+      "t": 4.566,
+      "z": -0.6528,
+      "r": 2.309513,
+      "sliceVisible": true,
+      "probeDistance": 7.35857,
+      "probeVisible": true
+    },
+    {
+      "t": 4.583,
+      "z": -0.6664,
+      "r": 2.305626,
+      "sliceVisible": true,
+      "probeDistance": 7.367176,
+      "probeVisible": true
+    },
+    {
+      "t": 4.6,
+      "z": -0.68,
+      "r": 2.301652,
+      "sliceVisible": true,
+      "probeDistance": 7.375798,
+      "probeVisible": true
+    },
+    {
+      "t": 4.617,
+      "z": -0.6936,
+      "r": 2.29759,
+      "sliceVisible": true,
+      "probeDistance": 7.384435,
+      "probeVisible": true
+    },
+    {
+      "t": 4.633,
+      "z": -0.7064,
+      "r": 2.293687,
+      "sliceVisible": true,
+      "probeDistance": 7.392577,
+      "probeVisible": true
+    },
+    {
+      "t": 4.65,
+      "z": -0.72,
+      "r": 2.289454,
+      "sliceVisible": true,
+      "probeDistance": 7.401243,
+      "probeVisible": true
+    },
+    {
+      "t": 4.667,
+      "z": -0.7336,
+      "r": 2.285133,
+      "sliceVisible": true,
+      "probeDistance": 7.409924,
+      "probeVisible": true
+    },
+    {
+      "t": 4.683,
+      "z": -0.7464,
+      "r": 2.280984,
+      "sliceVisible": true,
+      "probeDistance": 7.418107,
+      "probeVisible": true
+    },
+    {
+      "t": 4.7,
+      "z": -0.76,
+      "r": 2.276489,
+      "sliceVisible": true,
+      "probeDistance": 7.426816,
+      "probeVisible": true
+    },
+    {
+      "t": 4.717,
+      "z": -0.7736,
+      "r": 2.271903,
+      "sliceVisible": true,
+      "probeDistance": 7.43554,
+      "probeVisible": true
+    },
+    {
+      "t": 4.733,
+      "z": -0.7864,
+      "r": 2.267504,
+      "sliceVisible": true,
+      "probeDistance": 7.443764,
+      "probeVisible": true
+    },
+    {
+      "t": 4.75,
+      "z": -0.8,
+      "r": 2.262742,
+      "sliceVisible": true,
+      "probeDistance": 7.452516,
+      "probeVisible": true
+    },
+    {
+      "t": 4.767,
+      "z": -0.8136,
+      "r": 2.257887,
+      "sliceVisible": true,
+      "probeDistance": 7.461283,
+      "probeVisible": true
+    },
+    {
+      "t": 4.783,
+      "z": -0.8264,
+      "r": 2.253234,
+      "sliceVisible": true,
+      "probeDistance": 7.469547,
+      "probeVisible": true
+    },
+    {
+      "t": 4.8,
+      "z": -0.84,
+      "r": 2.248199,
+      "sliceVisible": true,
+      "probeDistance": 7.478342,
+      "probeVisible": true
+    },
+    {
+      "t": 4.817,
+      "z": -0.8536,
+      "r": 2.243071,
+      "sliceVisible": true,
+      "probeDistance": 7.487151,
+      "probeVisible": true
+    },
+    {
+      "t": 4.833,
+      "z": -0.8664,
+      "r": 2.238158,
+      "sliceVisible": true,
+      "probeDistance": 7.495455,
+      "probeVisible": true
+    },
+    {
+      "t": 4.85,
+      "z": -0.88,
+      "r": 2.232846,
+      "sliceVisible": true,
+      "probeDistance": 7.504292,
+      "probeVisible": true
+    },
+    {
+      "t": 4.867,
+      "z": -0.8936,
+      "r": 2.227438,
+      "sliceVisible": true,
+      "probeDistance": 7.513143,
+      "probeVisible": true
+    },
+    {
+      "t": 4.883,
+      "z": -0.9064,
+      "r": 2.22226,
+      "sliceVisible": true,
+      "probeDistance": 7.521487,
+      "probeVisible": true
+    },
+    {
+      "t": 4.9,
+      "z": -0.92,
+      "r": 2.216664,
+      "sliceVisible": true,
+      "probeDistance": 7.530365,
+      "probeVisible": true
+    },
+    {
+      "t": 4.917,
+      "z": -0.9336,
+      "r": 2.210971,
+      "sliceVisible": true,
+      "probeDistance": 7.539258,
+      "probeVisible": true
+    },
+    {
+      "t": 4.933,
+      "z": -0.9464,
+      "r": 2.205522,
+      "sliceVisible": true,
+      "probeDistance": 7.54764,
+      "probeVisible": true
+    },
+    {
+      "t": 4.95,
+      "z": -0.96,
+      "r": 2.199636,
+      "sliceVisible": true,
+      "probeDistance": 7.55656,
+      "probeVisible": true
+    },
+    {
+      "t": 4.966,
+      "z": -0.9728,
+      "r": 2.194006,
+      "sliceVisible": true,
+      "probeDistance": 7.564968,
+      "probeVisible": true
+    },
+    {
+      "t": 4.983,
+      "z": -0.9864,
+      "r": 2.187925,
+      "sliceVisible": true,
+      "probeDistance": 7.573915,
+      "probeVisible": true
+    },
+    {
+      "t": 5,
+      "z": -1,
+      "r": 2.181742,
+      "sliceVisible": true,
+      "probeDistance": 7.582875,
+      "probeVisible": true
+    },
+    {
+      "t": 5.016,
+      "z": -1.0128,
+      "r": 2.17583,
+      "sliceVisible": true,
+      "probeDistance": 7.591322,
+      "probeVisible": true
+    },
+    {
+      "t": 5.033,
+      "z": -1.0264,
+      "r": 2.169448,
+      "sliceVisible": true,
+      "probeDistance": 7.600309,
+      "probeVisible": true
+    },
+    {
+      "t": 5.05,
+      "z": -1.04,
+      "r": 2.162961,
+      "sliceVisible": true,
+      "probeDistance": 7.60931,
+      "probeVisible": true
+    },
+    {
+      "t": 5.067,
+      "z": -1.0536,
+      "r": 2.156369,
+      "sliceVisible": true,
+      "probeDistance": 7.618325,
+      "probeVisible": true
+    },
+    {
+      "t": 5.083,
+      "z": -1.0664,
+      "r": 2.150068,
+      "sliceVisible": true,
+      "probeDistance": 7.626822,
+      "probeVisible": true
+    },
+    {
+      "t": 5.1,
+      "z": -1.08,
+      "r": 2.143269,
+      "sliceVisible": true,
+      "probeDistance": 7.635863,
+      "probeVisible": true
+    },
+    {
+      "t": 5.117,
+      "z": -1.0936,
+      "r": 2.136361,
+      "sliceVisible": true,
+      "probeDistance": 7.644917,
+      "probeVisible": true
+    },
+    {
+      "t": 5.133,
+      "z": -1.1064,
+      "r": 2.12976,
+      "sliceVisible": true,
+      "probeDistance": 7.653452,
+      "probeVisible": true
+    },
+    {
+      "t": 5.15,
+      "z": -1.12,
+      "r": 2.12264,
+      "sliceVisible": true,
+      "probeDistance": 7.662532,
+      "probeVisible": true
+    },
+    {
+      "t": 5.166,
+      "z": -1.1328,
+      "r": 2.115837,
+      "sliceVisible": true,
+      "probeDistance": 7.671091,
+      "probeVisible": true
+    },
+    {
+      "t": 5.183,
+      "z": -1.1464,
+      "r": 2.108499,
+      "sliceVisible": true,
+      "probeDistance": 7.680197,
+      "probeVisible": true
+    },
+    {
+      "t": 5.2,
+      "z": -1.16,
+      "r": 2.101047,
+      "sliceVisible": true,
+      "probeDistance": 7.689317,
+      "probeVisible": true
+    },
+    {
+      "t": 5.216,
+      "z": -1.1728,
+      "r": 2.093929,
+      "sliceVisible": true,
+      "probeDistance": 7.697913,
+      "probeVisible": true
+    },
+    {
+      "t": 5.233,
+      "z": -1.1864,
+      "r": 2.086254,
+      "sliceVisible": true,
+      "probeDistance": 7.707058,
+      "probeVisible": true
+    },
+    {
+      "t": 5.249,
+      "z": -1.1992,
+      "r": 2.078923,
+      "sliceVisible": true,
+      "probeDistance": 7.715678,
+      "probeVisible": true
+    },
+    {
+      "t": 5.266,
+      "z": -1.2128,
+      "r": 2.071018,
+      "sliceVisible": true,
+      "probeDistance": 7.724848,
+      "probeVisible": true
+    },
+    {
+      "t": 5.283,
+      "z": -1.2264,
+      "r": 2.062994,
+      "sliceVisible": true,
+      "probeDistance": 7.734032,
+      "probeVisible": true
+    },
+    {
+      "t": 5.3,
+      "z": -1.24,
+      "r": 2.054848,
+      "sliceVisible": true,
+      "probeDistance": 7.743229,
+      "probeVisible": true
+    },
+    {
+      "t": 5.317,
+      "z": -1.2536,
+      "r": 2.046579,
+      "sliceVisible": true,
+      "probeDistance": 7.752439,
+      "probeVisible": true
+    },
+    {
+      "t": 5.333,
+      "z": -1.2664,
+      "r": 2.038684,
+      "sliceVisible": true,
+      "probeDistance": 7.761119,
+      "probeVisible": true
+    },
+    {
+      "t": 5.349,
+      "z": -1.2792,
+      "r": 2.030677,
+      "sliceVisible": true,
+      "probeDistance": 7.76981,
+      "probeVisible": true
+    },
+    {
+      "t": 5.367,
+      "z": -1.2936,
+      "r": 2.021534,
+      "sliceVisible": true,
+      "probeDistance": 7.779602,
+      "probeVisible": true
+    },
+    {
+      "t": 5.383,
+      "z": -1.3064,
+      "r": 2.013286,
+      "sliceVisible": true,
+      "probeDistance": 7.788317,
+      "probeVisible": true
+    },
+    {
+      "t": 5.4,
+      "z": -1.32,
+      "r": 2.004395,
+      "sliceVisible": true,
+      "probeDistance": 7.797589,
+      "probeVisible": true
+    },
+    {
+      "t": 5.416,
+      "z": -1.3328,
+      "r": 1.995907,
+      "sliceVisible": true,
+      "probeDistance": 7.806328,
+      "probeVisible": true
+    },
+    {
+      "t": 5.433,
+      "z": -1.3464,
+      "r": 1.986758,
+      "sliceVisible": true,
+      "probeDistance": 7.815625,
+      "probeVisible": true
+    },
+    {
+      "t": 5.45,
+      "z": -1.36,
+      "r": 1.977473,
+      "sliceVisible": true,
+      "probeDistance": 7.824935,
+      "probeVisible": true
+    },
+    {
+      "t": 5.466,
+      "z": -1.3728,
+      "r": 1.968609,
+      "sliceVisible": true,
+      "probeDistance": 7.833708,
+      "probeVisible": true
+    },
+    {
+      "t": 5.483,
+      "z": -1.3864,
+      "r": 1.959055,
+      "sliceVisible": true,
+      "probeDistance": 7.843042,
+      "probeVisible": true
+    },
+    {
+      "t": 5.5,
+      "z": -1.4,
+      "r": 1.949359,
+      "sliceVisible": true,
+      "probeDistance": 7.852388,
+      "probeVisible": true
+    },
+    {
+      "t": 5.516,
+      "z": -1.4128,
+      "r": 1.940102,
+      "sliceVisible": true,
+      "probeDistance": 7.861196,
+      "probeVisible": true
+    },
+    {
+      "t": 5.533,
+      "z": -1.4264,
+      "r": 1.930125,
+      "sliceVisible": true,
+      "probeDistance": 7.870566,
+      "probeVisible": true
+    },
+    {
+      "t": 5.55,
+      "z": -1.44,
+      "r": 1.92,
+      "sliceVisible": true,
+      "probeDistance": 7.879949,
+      "probeVisible": true
+    },
+    {
+      "t": 5.567,
+      "z": -1.4536,
+      "r": 1.909724,
+      "sliceVisible": true,
+      "probeDistance": 7.889344,
+      "probeVisible": true
+    },
+    {
+      "t": 5.583,
+      "z": -1.4664,
+      "r": 1.899913,
+      "sliceVisible": true,
+      "probeDistance": 7.898198,
+      "probeVisible": true
+    },
+    {
+      "t": 5.6,
+      "z": -1.48,
+      "r": 1.889339,
+      "sliceVisible": true,
+      "probeDistance": 7.907617,
+      "probeVisible": true
+    },
+    {
+      "t": 5.617,
+      "z": -1.4936,
+      "r": 1.878606,
+      "sliceVisible": true,
+      "probeDistance": 7.917047,
+      "probeVisible": true
+    },
+    {
+      "t": 5.633,
+      "z": -1.5064,
+      "r": 1.868357,
+      "sliceVisible": true,
+      "probeDistance": 7.925935,
+      "probeVisible": true
+    },
+    {
+      "t": 5.65,
+      "z": -1.52,
+      "r": 1.85731,
+      "sliceVisible": true,
+      "probeDistance": 7.935389,
+      "probeVisible": true
+    },
+    {
+      "t": 5.667,
+      "z": -1.5336,
+      "r": 1.846096,
+      "sliceVisible": true,
+      "probeDistance": 7.944856,
+      "probeVisible": true
+    },
+    {
+      "t": 5.683,
+      "z": -1.5464,
+      "r": 1.835387,
+      "sliceVisible": true,
+      "probeDistance": 7.953776,
+      "probeVisible": true
+    },
+    {
+      "t": 5.7,
+      "z": -1.56,
+      "r": 1.823842,
+      "sliceVisible": true,
+      "probeDistance": 7.963266,
+      "probeVisible": true
+    },
+    {
+      "t": 5.717,
+      "z": -1.5736,
+      "r": 1.812121,
+      "sliceVisible": true,
+      "probeDistance": 7.972767,
+      "probeVisible": true
+    },
+    {
+      "t": 5.733,
+      "z": -1.5864,
+      "r": 1.800926,
+      "sliceVisible": true,
+      "probeDistance": 7.981721,
+      "probeVisible": true
+    },
+    {
+      "t": 5.75,
+      "z": -1.6,
+      "r": 1.788854,
+      "sliceVisible": true,
+      "probeDistance": 7.991245,
+      "probeVisible": true
+    },
+    {
+      "t": 5.766,
+      "z": -1.6128,
+      "r": 1.777323,
+      "sliceVisible": true,
+      "probeDistance": 8.00022,
+      "probeVisible": true
+    },
+    {
+      "t": 5.783,
+      "z": -1.6264,
+      "r": 1.764886,
+      "sliceVisible": true,
+      "probeDistance": 8.009768,
+      "probeVisible": true
+    },
+    {
+      "t": 5.8,
+      "z": -1.64,
+      "r": 1.752256,
+      "sliceVisible": true,
+      "probeDistance": 8.019327,
+      "probeVisible": true
+    },
+    {
+      "t": 5.817,
+      "z": -1.6536,
+      "r": 1.739427,
+      "sliceVisible": true,
+      "probeDistance": 8.028897,
+      "probeVisible": true
+    },
+    {
+      "t": 5.833,
+      "z": -1.6664,
+      "r": 1.727169,
+      "sliceVisible": true,
+      "probeDistance": 8.037916,
+      "probeVisible": true
+    },
+    {
+      "t": 5.85,
+      "z": -1.68,
+      "r": 1.713943,
+      "sliceVisible": true,
+      "probeDistance": 8.047509,
+      "probeVisible": true
+    },
+    {
+      "t": 5.867,
+      "z": -1.6936,
+      "r": 1.700506,
+      "sliceVisible": true,
+      "probeDistance": 8.057114,
+      "probeVisible": true
+    },
+    {
+      "t": 5.883,
+      "z": -1.7064,
+      "r": 1.687661,
+      "sliceVisible": true,
+      "probeDistance": 8.066164,
+      "probeVisible": true
+    },
+    {
+      "t": 5.9,
+      "z": -1.72,
+      "r": 1.673798,
+      "sliceVisible": true,
+      "probeDistance": 8.075791,
+      "probeVisible": true
+    },
+    {
+      "t": 5.916,
+      "z": -1.7328,
+      "r": 1.660543,
+      "sliceVisible": true,
+      "probeDistance": 8.084862,
+      "probeVisible": true
+    },
+    {
+      "t": 5.933,
+      "z": -1.7464,
+      "r": 1.646234,
+      "sliceVisible": true,
+      "probeDistance": 8.094511,
+      "probeVisible": true
+    },
+    {
+      "t": 5.95,
+      "z": -1.76,
+      "r": 1.631686,
+      "sliceVisible": true,
+      "probeDistance": 8.104172,
+      "probeVisible": true
+    },
+    {
+      "t": 5.966,
+      "z": -1.7728,
+      "r": 1.61777,
+      "sliceVisible": true,
+      "probeDistance": 8.113274,
+      "probeVisible": true
+    },
+    {
+      "t": 5.983,
+      "z": -1.7864,
+      "r": 1.60274,
+      "sliceVisible": true,
+      "probeDistance": 8.122957,
+      "probeVisible": true
+    },
+    {
+      "t": 6,
+      "z": -1.8,
+      "r": 1.587451,
+      "sliceVisible": true,
+      "probeDistance": 8.13265,
+      "probeVisible": true
+    },
+    {
+      "t": 6.017,
+      "z": -1.8136,
+      "r": 1.571895,
+      "sliceVisible": true,
+      "probeDistance": 8.142355,
+      "probeVisible": true
+    },
+    {
+      "t": 6.033,
+      "z": -1.8264,
+      "r": 1.557005,
+      "sliceVisible": true,
+      "probeDistance": 8.151499,
+      "probeVisible": true
+    },
+    {
+      "t": 6.05,
+      "z": -1.84,
+      "r": 1.540909,
+      "sliceVisible": true,
+      "probeDistance": 8.161225,
+      "probeVisible": true
+    },
+    {
+      "t": 6.067,
+      "z": -1.8536,
+      "r": 1.524522,
+      "sliceVisible": true,
+      "probeDistance": 8.170963,
+      "probeVisible": true
+    },
+    {
+      "t": 6.083,
+      "z": -1.8664,
+      "r": 1.508824,
+      "sliceVisible": true,
+      "probeDistance": 8.180137,
+      "probeVisible": true
+    },
+    {
+      "t": 6.1,
+      "z": -1.88,
+      "r": 1.491844,
+      "sliceVisible": true,
+      "probeDistance": 8.189896,
+      "probeVisible": true
+    },
+    {
+      "t": 6.117,
+      "z": -1.8936,
+      "r": 1.474544,
+      "sliceVisible": true,
+      "probeDistance": 8.199666,
+      "probeVisible": true
+    },
+    {
+      "t": 6.133,
+      "z": -1.9064,
+      "r": 1.457957,
+      "sliceVisible": true,
+      "probeDistance": 8.208871,
+      "probeVisible": true
+    },
+    {
+      "t": 6.15,
+      "z": -1.92,
+      "r": 1.44,
+      "sliceVisible": true,
+      "probeDistance": 8.218662,
+      "probeVisible": true
+    },
+    {
+      "t": 6.167,
+      "z": -1.9336,
+      "r": 1.421686,
+      "sliceVisible": true,
+      "probeDistance": 8.228463,
+      "probeVisible": true
+    },
+    {
+      "t": 6.183,
+      "z": -1.9464,
+      "r": 1.404111,
+      "sliceVisible": true,
+      "probeDistance": 8.237698,
+      "probeVisible": true
+    },
+    {
+      "t": 6.2,
+      "z": -1.96,
+      "r": 1.385063,
+      "sliceVisible": true,
+      "probeDistance": 8.247521,
+      "probeVisible": true
+    },
+    {
+      "t": 6.217,
+      "z": -1.9736,
+      "r": 1.365615,
+      "sliceVisible": true,
+      "probeDistance": 8.257354,
+      "probeVisible": true
+    },
+    {
+      "t": 6.233,
+      "z": -1.9864,
+      "r": 1.346928,
+      "sliceVisible": true,
+      "probeDistance": 8.266619,
+      "probeVisible": true
+    },
+    {
+      "t": 6.249,
+      "z": -1.9992,
+      "r": 1.327855,
+      "sliceVisible": true,
+      "probeDistance": 8.275893,
+      "probeVisible": true
+    },
+    {
+      "t": 6.267,
+      "z": -2.0136,
+      "r": 1.305915,
+      "sliceVisible": true,
+      "probeDistance": 8.286337,
+      "probeVisible": true
+    },
+    {
+      "t": 6.283,
+      "z": -2.0264,
+      "r": 1.285964,
+      "sliceVisible": true,
+      "probeDistance": 8.295631,
+      "probeVisible": true
+    },
+    {
+      "t": 6.3,
+      "z": -2.04,
+      "r": 1.264278,
+      "sliceVisible": true,
+      "probeDistance": 8.305516,
+      "probeVisible": true
+    },
+    {
+      "t": 6.317,
+      "z": -2.0536,
+      "r": 1.242066,
+      "sliceVisible": true,
+      "probeDistance": 8.315412,
+      "probeVisible": true
+    },
+    {
+      "t": 6.333,
+      "z": -2.0664,
+      "r": 1.220652,
+      "sliceVisible": true,
+      "probeDistance": 8.324735,
+      "probeVisible": true
+    },
+    {
+      "t": 6.35,
+      "z": -2.08,
+      "r": 1.19733,
+      "sliceVisible": true,
+      "probeDistance": 8.334651,
+      "probeVisible": true
+    },
+    {
+      "t": 6.367,
+      "z": -2.0936,
+      "r": 1.173388,
+      "sliceVisible": true,
+      "probeDistance": 8.344577,
+      "probeVisible": true
+    },
+    {
+      "t": 6.383,
+      "z": -2.1064,
+      "r": 1.150252,
+      "sliceVisible": true,
+      "probeDistance": 8.353928,
+      "probeVisible": true
+    },
+    {
+      "t": 6.399,
+      "z": -2.1192,
+      "r": 1.126495,
+      "sliceVisible": true,
+      "probeDistance": 8.363289,
+      "probeVisible": true
+    },
+    {
+      "t": 6.416,
+      "z": -2.1328,
+      "r": 1.100529,
+      "sliceVisible": true,
+      "probeDistance": 8.373245,
+      "probeVisible": true
+    },
+    {
+      "t": 6.433,
+      "z": -2.1464,
+      "r": 1.073763,
+      "sliceVisible": true,
+      "probeDistance": 8.383211,
+      "probeVisible": true
+    },
+    {
+      "t": 6.449,
+      "z": -2.1592,
+      "r": 1.047786,
+      "sliceVisible": true,
+      "probeDistance": 8.392601,
+      "probeVisible": true
+    },
+    {
+      "t": 6.466,
+      "z": -2.1728,
+      "r": 1.019284,
+      "sliceVisible": true,
+      "probeDistance": 8.402586,
+      "probeVisible": true
+    },
+    {
+      "t": 6.483,
+      "z": -2.1864,
+      "r": 0.989775,
+      "sliceVisible": true,
+      "probeDistance": 8.412583,
+      "probeVisible": true
+    },
+    {
+      "t": 6.499,
+      "z": -2.1992,
+      "r": 0.960999,
+      "sliceVisible": true,
+      "probeDistance": 8.422,
+      "probeVisible": true
+    },
+    {
+      "t": 6.516,
+      "z": -2.2128,
+      "r": 0.929256,
+      "sliceVisible": true,
+      "probeDistance": 8.432015,
+      "probeVisible": true
+    },
+    {
+      "t": 6.533,
+      "z": -2.2264,
+      "r": 0.896182,
+      "sliceVisible": true,
+      "probeDistance": 8.442041,
+      "probeVisible": true
+    },
+    {
+      "t": 6.549,
+      "z": -2.2392,
+      "r": 0.863703,
+      "sliceVisible": true,
+      "probeDistance": 8.451486,
+      "probeVisible": true
+    },
+    {
+      "t": 6.567,
+      "z": -2.2536,
+      "r": 0.825401,
+      "sliceVisible": true,
+      "probeDistance": 8.462122,
+      "probeVisible": true
+    },
+    {
+      "t": 6.583,
+      "z": -2.2664,
+      "r": 0.789576,
+      "sliceVisible": true,
+      "probeDistance": 8.471586,
+      "probeVisible": true
+    },
+    {
+      "t": 6.6,
+      "z": -2.28,
+      "r": 0.7494,
+      "sliceVisible": true,
+      "probeDistance": 8.481651,
+      "probeVisible": true
+    },
+    {
+      "t": 6.617,
+      "z": -2.2936,
+      "r": 0.706682,
+      "sliceVisible": true,
+      "probeDistance": 8.491725,
+      "probeVisible": true
+    },
+    {
+      "t": 6.633,
+      "z": -2.3064,
+      "r": 0.663716,
+      "sliceVisible": true,
+      "probeDistance": 8.501216,
+      "probeVisible": true
+    },
+    {
+      "t": 6.649,
+      "z": -2.3192,
+      "r": 0.617504,
+      "sliceVisible": true,
+      "probeDistance": 8.510716,
+      "probeVisible": true
+    },
+    {
+      "t": 6.667,
+      "z": -2.3336,
+      "r": 0.560634,
+      "sliceVisible": true,
+      "probeDistance": 8.521414,
+      "probeVisible": true
+    },
+    {
+      "t": 6.683,
+      "z": -2.3464,
+      "r": 0.504388,
+      "sliceVisible": true,
+      "probeDistance": 8.530932,
+      "probeVisible": true
+    },
+    {
+      "t": 6.7,
+      "z": -2.36,
+      "r": 0.436348,
+      "sliceVisible": true,
+      "probeDistance": 8.541054,
+      "probeVisible": true
+    },
+    {
+      "t": 6.717,
+      "z": -2.3736,
+      "r": 0.354997,
+      "sliceVisible": true,
+      "probeDistance": 8.551186,
+      "probeVisible": true
+    },
+    {
+      "t": 6.733,
+      "z": -2.3864,
+      "r": 0.255137,
+      "sliceVisible": true,
+      "probeDistance": 8.56073,
+      "probeVisible": true
+    },
+    {
+      "t": 6.75,
+      "z": -2.4,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.570881,
+      "probeVisible": true
+    },
+    {
+      "t": 6.767,
+      "z": -2.4136,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.581041,
+      "probeVisible": true
+    },
+    {
+      "t": 6.783,
+      "z": -2.4264,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.590612,
+      "probeVisible": true
+    },
+    {
+      "t": 6.8,
+      "z": -2.44,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.600791,
+      "probeVisible": true
+    },
+    {
+      "t": 6.817,
+      "z": -2.4536,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.610979,
+      "probeVisible": true
+    },
+    {
+      "t": 6.833,
+      "z": -2.4664,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.620576,
+      "probeVisible": true
+    },
+    {
+      "t": 6.85,
+      "z": -2.48,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.630782,
+      "probeVisible": true
+    },
+    {
+      "t": 6.867,
+      "z": -2.4936,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.640998,
+      "probeVisible": true
+    },
+    {
+      "t": 6.883,
+      "z": -2.5064,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.650621,
+      "probeVisible": true
+    },
+    {
+      "t": 6.9,
+      "z": -2.52,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.660854,
+      "probeVisible": true
+    },
+    {
+      "t": 6.917,
+      "z": -2.5336,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.671097,
+      "probeVisible": true
+    },
+    {
+      "t": 6.933,
+      "z": -2.5464,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.680746,
+      "probeVisible": true
+    },
+    {
+      "t": 6.95,
+      "z": -2.56,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.691007,
+      "probeVisible": true
+    },
+    {
+      "t": 6.967,
+      "z": -2.5736,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.701277,
+      "probeVisible": true
+    },
+    {
+      "t": 6.983,
+      "z": -2.5864,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.710951,
+      "probeVisible": true
+    },
+    {
+      "t": 7,
+      "z": -2.6,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.721238,
+      "probeVisible": true
+    },
+    {
+      "t": 7.017,
+      "z": -2.6136,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.731535,
+      "probeVisible": true
+    },
+    {
+      "t": 7.033,
+      "z": -2.6264,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.741234,
+      "probeVisible": true
+    },
+    {
+      "t": 7.05,
+      "z": -2.64,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.751548,
+      "probeVisible": true
+    },
+    {
+      "t": 7.067,
+      "z": -2.6536,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.761872,
+      "probeVisible": true
+    },
+    {
+      "t": 7.083,
+      "z": -2.6664,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.771596,
+      "probeVisible": true
+    },
+    {
+      "t": 7.1,
+      "z": -2.68,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.781936,
+      "probeVisible": true
+    },
+    {
+      "t": 7.116,
+      "z": -2.6928,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.791676,
+      "probeVisible": true
+    },
+    {
+      "t": 7.133,
+      "z": -2.7064,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.802034,
+      "probeVisible": true
+    },
+    {
+      "t": 7.15,
+      "z": -2.72,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.8124,
+      "probeVisible": true
+    },
+    {
+      "t": 7.166,
+      "z": -2.7328,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.822165,
+      "probeVisible": true
+    },
+    {
+      "t": 7.183,
+      "z": -2.7464,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.832548,
+      "probeVisible": true
+    },
+    {
+      "t": 7.2,
+      "z": -2.76,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.842941,
+      "probeVisible": true
+    },
+    {
+      "t": 7.217,
+      "z": -2.7736,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.853342,
+      "probeVisible": true
+    },
+    {
+      "t": 7.233,
+      "z": -2.7864,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.863139,
+      "probeVisible": true
+    },
+    {
+      "t": 7.25,
+      "z": -2.8,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.873556,
+      "probeVisible": true
+    },
+    {
+      "t": 7.267,
+      "z": -2.8136,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.883982,
+      "probeVisible": true
+    },
+    {
+      "t": 7.283,
+      "z": -2.8264,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.893803,
+      "probeVisible": true
+    },
+    {
+      "t": 7.3,
+      "z": -2.84,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.904246,
+      "probeVisible": true
+    },
+    {
+      "t": 7.316,
+      "z": -2.8528,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.914083,
+      "probeVisible": true
+    },
+    {
+      "t": 7.333,
+      "z": -2.8664,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.924542,
+      "probeVisible": true
+    },
+    {
+      "t": 7.35,
+      "z": -2.88,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.93501,
+      "probeVisible": true
+    },
+    {
+      "t": 7.367,
+      "z": -2.8936,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.945486,
+      "probeVisible": true
+    },
+    {
+      "t": 7.383,
+      "z": -2.9064,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.955354,
+      "probeVisible": true
+    },
+    {
+      "t": 7.4,
+      "z": -2.92,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.965846,
+      "probeVisible": true
+    },
+    {
+      "t": 7.417,
+      "z": -2.9336,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.976347,
+      "probeVisible": true
+    },
+    {
+      "t": 7.433,
+      "z": -2.9464,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.986238,
+      "probeVisible": true
+    },
+    {
+      "t": 7.449,
+      "z": -2.9592,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 8.996136,
+      "probeVisible": true
+    },
+    {
+      "t": 7.467,
+      "z": -2.9736,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 9.00728,
+      "probeVisible": true
+    },
+    {
+      "t": 7.483,
+      "z": -2.9864,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 9.017194,
+      "probeVisible": true
+    },
+    {
+      "t": 7.5,
+      "z": -3,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 9.027735,
+      "probeVisible": true
+    },
+    {
+      "t": 7.516,
+      "z": -3.0128,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 9.037664,
+      "probeVisible": true
+    },
+    {
+      "t": 7.533,
+      "z": -3.0264,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 9.048221,
+      "probeVisible": true
+    },
+    {
+      "t": 7.549,
+      "z": -3.0392,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 9.058164,
+      "probeVisible": true
+    },
+    {
+      "t": 7.567,
+      "z": -3.0536,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 9.069359,
+      "probeVisible": true
+    },
+    {
+      "t": 7.583,
+      "z": -3.0664,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 9.079318,
+      "probeVisible": true
+    },
+    {
+      "t": 7.6,
+      "z": -3.08,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 9.089906,
+      "probeVisible": true
+    },
+    {
+      "t": 7.617,
+      "z": -3.0936,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 9.100503,
+      "probeVisible": true
+    },
+    {
+      "t": 7.633,
+      "z": -3.1064,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 9.110484,
+      "probeVisible": true
+    },
+    {
+      "t": 7.65,
+      "z": -3.12,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 9.121096,
+      "probeVisible": true
+    },
+    {
+      "t": 7.667,
+      "z": -3.1336,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 9.131717,
+      "probeVisible": true
+    },
+    {
+      "t": 7.683,
+      "z": -3.1464,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 9.141719,
+      "probeVisible": true
+    },
+    {
+      "t": 7.7,
+      "z": -3.16,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 9.152355,
+      "probeVisible": true
+    },
+    {
+      "t": 7.716,
+      "z": -3.1728,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 9.162372,
+      "probeVisible": true
+    },
+    {
+      "t": 7.733,
+      "z": -3.1864,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 9.173023,
+      "probeVisible": true
+    },
+    {
+      "t": 7.75,
+      "z": -3.2,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 9.183681,
+      "probeVisible": true
+    },
+    {
+      "t": 7.767,
+      "z": -3.2136,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 9.194347,
+      "probeVisible": true
+    },
+    {
+      "t": 7.783,
+      "z": -3.2264,
+      "r": 0,
+      "sliceVisible": false,
+      "probeDistance": 9.204393,
+      "probeVisible": true
+    }
+  ]
+}

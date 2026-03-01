@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Constrained Observation Lab (Flatland Slice Inference)</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="header">
+        <div>
+          <p class="eyebrow">Constrained Observation Lab</p>
+          <h1>Flatland Slice Inference</h1>
+          <p class="subtle">
+            Observe a 2D circular slice produced by a sphere intersecting the plane over time.
+          </p>
+        </div>
+      </header>
+
+      <section class="layout">
+        <div class="main-column">
+          <div class="panel canvas-panel">
+            <div class="canvas-block">
+              <div class="panel-title">World</div>
+              <canvas id="worldCanvas" width="480" height="360"></canvas>
+            </div>
+            <div class="canvas-block">
+              <div class="panel-title">Plot</div>
+              <canvas id="plotCanvas" width="480" height="360"></canvas>
+            </div>
+          </div>
+
+          <section class="panel science-bench" aria-label="Science Bench">
+            <div class="bench-header">
+              <div class="panel-title">Science Bench</div>
+              <div class="bench-meta">
+                <span id="arcStatusValue">Arc: recording</span>
+                <span id="arcDurationValue">Duration: 0.00s</span>
+                <span id="arcPeakValue">Peak r: 0.000</span>
+              </div>
+            </div>
+            <div class="bench-grid">
+              <div class="canvas-block">
+                <div class="panel-title">Observed vs Predicted</div>
+                <div class="inline-note">
+                  <span>
+                    Observed r(t)
+                    <button class="info-tip" type="button" aria-label="Observed r(t) help">
+                      i
+                      <span class="tip-bubble">What Flatland can measure: the circle’s size.</span>
+                    </button>
+                  </span>
+                  <span>
+                    Predicted r̂(t)
+                    <button class="info-tip" type="button" aria-label="Predicted r hat help">
+                      i
+                      <span class="tip-bubble">What the working model expects to measure.</span>
+                    </button>
+                  </span>
+                </div>
+                <canvas id="plotPredCanvas" width="480" height="260"></canvas>
+              </div>
+              <div class="canvas-block">
+                <div class="bench-readout">
+                  <span id="residualNowValue">
+                    Residual: —
+                    <button class="info-tip" type="button" aria-label="Residual help">
+                      i
+                      <span class="tip-bubble">Observed minus predicted. This is the alarm bell.</span>
+                    </button>
+                  </span>
+                  <span id="rmseValue">RMSE: —</span>
+                </div>
+                <div class="panel-title">Error (Residual)</div>
+                <canvas id="plotErrCanvas" width="480" height="260"></canvas>
+              </div>
+            </div>
+            <div class="run-log-box">
+              <div class="bench-log-header">
+                <div class="panel-title">Run Log</div>
+                <div class="drift-pill">
+                  Drift threshold
+                  <button class="info-tip" type="button" aria-label="Drift threshold help">
+                    i
+                    <span class="tip-bubble">How wrong is ‘wrong enough’ to flag.</span>
+                  </button>
+                  <span id="driftThresholdValue">0.15</span>
+                </div>
+              </div>
+              <ul id="runLogList" class="run-log-list"></ul>
+            </div>
+            <div class="run-log-box">
+              <div class="panel-title">What this 2D world can’t tell</div>
+              <p>We only measure the circle’s size. That’s real data, but it’s incomplete.</p>
+              <p>Even with perfect math, depth has a mirror ambiguity: z = ±|z|.</p>
+              <p>Two different hidden paths can produce the same slices.</p>
+            </div>
+            <div class="run-log-box">
+              <div class="panel-title">What to try</div>
+              <ul class="run-log-list">
+                <li>Change Reality (hidden) to change what’s happening.</li>
+                <li>Change Working Model to change the prediction.</li>
+                <li>Watch Error (Residual) to see drift.</li>
+                <li>Use Auto-correct to see the model recover.</li>
+              </ul>
+            </div>
+            <p class="bench-footer-note">
+              Next question: what changes when the observer has more freedom and more measurements (3D)?
+            </p>
+          </section>
+        </div>
+
+        <aside class="panel controls">
+          <div class="button-row">
+            <button id="playPauseBtn" type="button">Pause</button>
+            <button id="stepBtn" type="button">Step</button>
+            <button id="resetBtn" type="button">Reset</button>
+            <button id="copyLinkBtn" type="button">Copy Link</button>
+            <button id="exportJsonBtn" type="button">Export JSON</button>
+          </div>
+          <section class="info-box" aria-label="Run recorder">
+            <div class="panel-title">Run Recorder</div>
+            <button id="exportLastRunBtn" type="button" disabled>Export Last Run</button>
+            <label class="toggle-row" for="autoExportLastRunInput">
+              <span>Auto-export on run end</span>
+              <input id="autoExportLastRunInput" type="checkbox" />
+            </label>
+            <p>Run once first.</p>
+            <p id="lastRunStatus" class="status">Last run: none yet.</p>
+          </section>
+          <div class="nav-link-box">
+            <button id="open3dBtn" type="button">Open 3D with these settings</button>
+            <label class="control nav-input">
+              <span>3D dev base URL</span>
+              <input id="dev3dBaseInput" type="url" placeholder="http://localhost:5174/" />
+            </label>
+            <p>Opens in a new tab with matching settings.</p>
+          </div>
+
+          <section class="info-box" aria-label="Measurement channels">
+            <div class="panel-title">Measurement channels</div>
+            <p><strong>1 channel</strong> (slice radius)</p>
+            <p>More independent measurements reduce ambiguity.</p>
+          </section>
+
+          <section class="info-box" aria-label="Paper Mode">
+            <div class="panel-title">Paper Mode</div>
+            <button id="paperModeBtn" type="button">Generate Paper Artifacts</button>
+            <p>Exports two JSON files (pre and post correction).</p>
+            <p id="paperModeStatus" class="status">Paper Mode: idle</p>
+            <p id="paperModeSummary" class="status"></p>
+          </section>
+
+          <section class="info-box guide-box" aria-label="How to use this demo">
+            <div class="panel-title">How to use this demo</div>
+            <ol class="guide-list">
+              <li>Reality (hidden) controls what happens.</li>
+              <li>We only measure the circle size.</li>
+              <li>The working model can be wrong.</li>
+              <li>Use “Nudge model wrong” or “World shift” to create drift.</li>
+              <li>Watch Error/Residual.</li>
+              <li>Use “Correct model” or “Auto-correct model” to recover.</li>
+            </ol>
+          </section>
+
+          <label class="control">
+            <span>Speed</span>
+            <input id="timeScaleInput" type="range" min="0" max="4" step="0.05" />
+            <output id="timeScaleValue"></output>
+          </label>
+
+          <div class="panel-title section-label">
+            Reality (hidden)
+            <button class="info-tip" type="button" aria-label="Reality hidden help">
+              i
+              <span class="tip-bubble">What’s actually happening. The model isn’t allowed to read this.</span>
+            </button>
+          </div>
+
+          <label class="toggle-row" for="slowModeInput">
+            <span>Slow mode</span>
+            <input id="slowModeInput" type="checkbox" />
+          </label>
+
+          <label class="control">
+            <span>R</span>
+            <input id="rInput" type="range" min="0.2" max="8" step="0.05" />
+            <output id="rValue"></output>
+          </label>
+
+          <label class="control">
+            <span>z0</span>
+            <input id="z0Input" type="range" min="-8" max="8" step="0.05" />
+            <output id="z0Value"></output>
+          </label>
+
+          <label class="control">
+            <span>v</span>
+            <input id="vInput" type="range" min="-4" max="4" step="0.05" />
+            <output id="vValue"></output>
+          </label>
+
+          <label class="control seed-control">
+            <span>Seed</span>
+            <input id="seedInput" type="number" step="1" inputmode="numeric" />
+          </label>
+
+          <button id="worldShiftBtn" type="button">World shift</button>
+
+          <section class="info-box" aria-label="Working model">
+            <div class="panel-title">
+              Working Model
+              <button class="info-tip" type="button" aria-label="Working model help">
+                i
+                <span class="tip-bubble">Our best explanation based only on measurements. It can be wrong.</span>
+              </button>
+            </div>
+
+            <label class="control">
+              <span>R̂</span>
+              <input id="rHatInput" type="range" min="0.2" max="8" step="0.05" />
+              <output id="rHatValue"></output>
+            </label>
+
+            <label class="control">
+              <span>ẑ0</span>
+              <input id="z0HatInput" type="range" min="-8" max="8" step="0.05" />
+              <output id="z0HatValue"></output>
+            </label>
+
+            <label class="control">
+              <span>v̂</span>
+              <input id="vHatInput" type="range" min="-4" max="4" step="0.05" />
+              <output id="vHatValue"></output>
+            </label>
+
+            <div class="button-row compact-row">
+              <button id="nudgeModelBtn" type="button">Nudge model wrong</button>
+              <button id="matchTruthBtn" type="button">Correct model</button>
+            </div>
+
+            <label class="toggle-row" for="autoCorrectInput">
+              <span>
+                Auto-correct model
+                <button class="info-tip" type="button" aria-label="Auto correct help">
+                  i
+                  <span class="tip-bubble">Adjusts the working model using recent data to reduce error.</span>
+                </button>
+              </span>
+              <input id="autoCorrectInput" type="checkbox" />
+            </label>
+          </section>
+
+          <section class="info-box" aria-label="Info">
+            <div class="panel-title">Info</div>
+            <p>Allowed to observe: <strong>r(t)</strong> only (for now)</p>
+            <p>Residual: <strong>observed minus predicted radius</strong></p>
+            <p class="legend-text">Legend: r(t) = sqrt(max(0, R^2 - z(t)^2))</p>
+            <details class="truth-box">
+              <summary>Reality (hidden)</summary>
+              <p>Hidden: z(t)</p>
+              <p id="truthValue">z(t) = 0.000</p>
+              <p id="modelTruthValue">ẑ(t) = 0.000</p>
+            </details>
+          </section>
+
+          <p id="statusText" class="status" aria-live="polite"></p>
+        </aside>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

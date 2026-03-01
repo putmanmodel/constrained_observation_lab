@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Constrained Observation 3D</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="header">
+        <div>
+          <p class="eyebrow">Constrained Observation 3D</p>
+          <h1>Flatland Slice, Now With 3D Truth</h1>
+          <p class="subtle">
+            A sphere moves through a fixed plane at z = 0. The plane only “sees” the intersection circle.
+          </p>
+        </div>
+      </header>
+
+      <section class="layout">
+        <section class="panel viewport-panel">
+          <div class="panel-top">
+            <div class="panel-title">Scene</div>
+            <div id="readout" class="readout">z(t)=0.000, r(t)=0.000</div>
+          </div>
+          <div id="depthStatus" class="depth-status">Sphere is BELOW the plane</div>
+          <div id="observerReadout" class="observer-readout">Observer distance: 0.000</div>
+          <div id="sceneRoot" class="scene-root">
+            <div id="orbitHint" class="orbit-hint">
+              <button class="hint-icon" type="button" aria-label="Orbit controls help">
+                ⓘ
+                <span class="hint-bubble">Drag to rotate • Scroll to zoom • Right-drag to pan</span>
+              </button>
+              <span>Drag to rotate • Scroll to zoom • Right-drag to pan</span>
+            </div>
+          </div>
+        </section>
+
+        <aside class="panel controls">
+          <div class="button-row">
+            <button id="playPauseBtn" type="button">Pause</button>
+            <button id="resetBtn" type="button">Reset</button>
+            <button id="flipBtn" type="button">Mirror depth (z → −z)</button>
+          </div>
+          <div class="button-row">
+            <button id="runABtn" type="button">Run A</button>
+            <button id="runBBtn" type="button">Run B (mirrored)</button>
+          </div>
+          <div id="activeRun" class="readout">Active run: A</div>
+          <div id="initStatus" class="readout">Init: defaults</div>
+          <details class="try-box">
+            <summary>Try this</summary>
+            <p>In Slice-only view, A and B look the same.</p>
+            <p>Switch to 3D truth to see which side of the plane the sphere is on.</p>
+            <div class="button-row compact-row">
+              <button id="tryRunABtn" type="button">Run A</button>
+              <button id="tryRunBBtn" type="button">Run B (mirrored)</button>
+            </div>
+          </details>
+          <div class="nav-link-box">
+            <button id="open2dBtn" type="button">Open 2D with these settings</button>
+            <button id="copyLinkBtn" type="button">Copy Link</button>
+            <button id="exportJsonBtn" type="button">Export JSON</button>
+            <label class="control nav-input">
+              <span>2D dev base URL</span>
+              <input id="dev2dBaseInput" type="url" placeholder="http://localhost:5173/" />
+            </label>
+            <p>Opens in a new tab with matching settings.</p>
+          </div>
+
+          <section class="info-box" aria-label="Measurement channels">
+            <div class="panel-title">Measurement channels</div>
+            <p id="measurementChannelsValue"><strong>1 channel</strong> (slice radius)</p>
+            <p>More independent measurements reduce ambiguity.</p>
+          </section>
+
+          <label class="control">
+            <span>Speed</span>
+            <input id="speedInput" type="range" min="0" max="4" step="0.05" />
+            <output id="speedValue"></output>
+          </label>
+
+          <label class="control">
+            <span>R</span>
+            <input id="rInput" type="range" min="0.4" max="5" step="0.05" />
+            <output id="rValue"></output>
+          </label>
+
+          <label class="control">
+            <span>z0</span>
+            <input id="z0Input" type="range" min="-6" max="6" step="0.05" />
+            <output id="z0Value"></output>
+          </label>
+
+          <label class="control">
+            <span>v</span>
+            <input id="vInput" type="range" min="-3" max="3" step="0.05" />
+            <output id="vValue"></output>
+          </label>
+
+          <label class="toggle-row" for="sliceOnlyInput">
+            <span>Show only the slice (2D view)</span>
+            <input id="sliceOnlyInput" type="checkbox" />
+          </label>
+
+          <label class="toggle-row" for="showProbeInput">
+            <span>
+              Observer (probe) — distance measurement
+              <button class="hint-icon" type="button" aria-label="Probe help">
+                ⓘ
+                <span class="hint-bubble">A stand-in for an extra measurement you can make in 3D.</span>
+              </button>
+              <small class="toggle-note">Show probe</small>
+            </span>
+            <input id="showProbeInput" type="checkbox" checked />
+          </label>
+
+          <p class="mirror-note">Slice-only can’t tell above vs below; both produce the same circle.</p>
+          <p class="mirror-note">Slice-only shows what a constrained observer measures. 3D shows the full geometry that produced it.</p>
+        </aside>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
